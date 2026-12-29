@@ -1,0 +1,462 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "\u3053\u306eLG\u88fd\u30c7\u30d0\u30a4\u30b9\u306b\u306f\u3001\u3059\u3067\u306b\u3053\u306e\u8d64\u5916\u7dda\u30a8\u30f3\u30c6\u30a3\u30c6\u30a3\u304c\u8a2d\u5b9a\u3055\u308c\u3066\u3044\u307e\u3059\u3002",
+            "no_infrared_emitters": "\u8d64\u5916\u7dda\u30a8\u30f3\u30c6\u30a3\u30c6\u30a3\u304c\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3002\u5148\u306b\u8d64\u5916\u7dda\u30c7\u30d0\u30a4\u30b9\u3092\u30bb\u30c3\u30c8\u30a2\u30c3\u30d7\u3057\u3066\u304f\u3060\u3055\u3044\u3002",
+            "no_infrared_entities": "\u8d64\u5916\u7dda\u30a8\u30f3\u30c6\u30a3\u30c6\u30a3\u304c\u898b\u3064\u304b\u308a\u307e\u305b\u3093\u3002\u5148\u306b\u8d64\u5916\u7dda\u30c7\u30d0\u30a4\u30b9\u3092\u30bb\u30c3\u30c8\u30a2\u30c3\u30d7\u3057\u3066\u304f\u3060\u3055\u3044\u3002"
+        },
+        "error": {
+            "missing_infrared_entity": "\u8d64\u5916\u7dda\u767a\u4fe1\u5668\u307e\u305f\u306f\u53d7\u4fe1\u5668\u3092\u9078\u629e\u3057\u3066\u304f\u3060\u3055\u3044\u3002",
+            "no_hvac_modes": "\u30b5\u30dd\u30fc\u30c8\u3055\u308c\u3066\u3044\u308b\u30e2\u30fc\u30c9\u3092\u5c11\u306a\u304f\u3068\u30821\u3064\u9078\u629e\u3057\u3066\u304f\u3060\u3055\u3044\u3002"
+        },
+        "step": {
+            "ac": {
+                "data": {
+                    "hvac_modes": "\u30b5\u30dd\u30fc\u30c8\u3055\u308c\u3066\u3044\u308b\u30e2\u30fc\u30c9",
+                    "infrared_entity_id": "\u8d64\u5916\u7dda\u9001\u4fe1\u6a5f",
+                    "infrared_receiver_entity_id": "\u8d64\u5916\u7dda\u53d7\u4fe1\u6a5f"
+                },
+                "data_description": {
+                    "hvac_modes": "\u304a\u4f7f\u3044\u306e\u30a8\u30a2\u30b3\u30f3\u304c\u5bfe\u5fdc\u3057\u3066\u3044\u308b\u904b\u8ee2\u30e2\u30fc\u30c9\u3092\u9078\u629e\u3057\u3066\u304f\u3060\u3055\u3044\u3002\u6696\u623f\u6a5f\u80fd\u306f\u3001\u3059\u3079\u3066\u306e\u30e2\u30c7\u30eb\u3067\u5229\u7528\u3067\u304d\u308b\u308f\u3051\u3067\u306f\u3042\u308a\u307e\u305b\u3093\u3002",
+                    "infrared_entity_id": "\u30b3\u30de\u30f3\u30c9\u9001\u4fe1\u306b\u4f7f\u7528\u3059\u308b\u8d64\u5916\u7dda\u9001\u4fe1\u6a5f\u3002",
+                    "infrared_receiver_entity_id": "\u30aa\u30d7\u30b7\u30e7\u30f3 \u2014 \u7269\u7406\u30ea\u30e2\u30b3\u30f3\u304c\u4f7f\u7528\u3055\u308c\u305f\u969b\u306b\u3001\u7d71\u5408\u6a5f\u80fd\u304c\u72b6\u614b\u3092\u66f4\u65b0\u3067\u304d\u308b\u3088\u3046\u306b\u3057\u307e\u3059\u3002"
+                },
+                "description": "\u8d64\u5916\u7dda\u30a8\u30df\u30c3\u30bf\u30fc\u3068\u3001\u304a\u4f7f\u3044\u306eLG\u88fd\u30a8\u30a2\u30b3\u30f3\u304c\u5bfe\u5fdc\u3057\u3066\u3044\u308b\u30e2\u30fc\u30c9\u3092\u9078\u629e\u3057\u3066\u304f\u3060\u3055\u3044\u3002",
+                "title": "LG\u88fd\u30a8\u30a2\u30b3\u30f3\u306e\u8a2d\u5b9a"
+            },
+            "home_theater": {
+                "data": {
+                    "infrared_entity_id": "\u8d64\u5916\u7dda\u9001\u4fe1\u6a5f"
+                },
+                "data_description": {
+                    "infrared_entity_id": "\u30b3\u30de\u30f3\u30c9\u9001\u4fe1\u306b\u4f7f\u7528\u3059\u308b\u8d64\u5916\u7dda\u9001\u4fe1\u6a5f\u3002"
+                },
+                "description": "\u304a\u4f7f\u3044\u306eLG\u30db\u30fc\u30e0\u30b7\u30a2\u30bf\u30fc\u3067\u4f7f\u7528\u3059\u308b\u8d64\u5916\u7dda\u30a8\u30df\u30c3\u30bf\u30fc\u3092\u304a\u9078\u3073\u304f\u3060\u3055\u3044\u3002",
+                "title": "LG\u30db\u30fc\u30e0\u30b7\u30a2\u30bf\u30fc\u306e\u30bb\u30c3\u30c8\u30a2\u30c3\u30d7"
+            },
+            "reconfigure": {
+                "data": {
+                    "hvac_modes": "\u30b5\u30dd\u30fc\u30c8\u3055\u308c\u3066\u3044\u308b\u30e2\u30fc\u30c9",
+                    "infrared_entity_id": "\u8d64\u5916\u7dda\u9001\u4fe1\u6a5f",
+                    "infrared_receiver_entity_id": "\u8d64\u5916\u7dda\u53d7\u4fe1\u6a5f"
+                },
+                "data_description": {
+                    "hvac_modes": "\u304a\u4f7f\u3044\u306e\u30a8\u30a2\u30b3\u30f3\u304c\u5bfe\u5fdc\u3057\u3066\u3044\u308b\u904b\u8ee2\u30e2\u30fc\u30c9\u3092\u9078\u629e\u3057\u3066\u304f\u3060\u3055\u3044\u3002\u6696\u623f\u6a5f\u80fd\u306f\u3001\u3059\u3079\u3066\u306e\u30e2\u30c7\u30eb\u3067\u5229\u7528\u3067\u304d\u308b\u308f\u3051\u3067\u306f\u3042\u308a\u307e\u305b\u3093\u3002",
+                    "infrared_entity_id": "\u30b3\u30de\u30f3\u30c9\u9001\u4fe1\u306b\u4f7f\u7528\u3059\u308b\u8d64\u5916\u7dda\u9001\u4fe1\u6a5f\u3002",
+                    "infrared_receiver_entity_id": "\u4fe1\u53f7\u306e\u53d7\u4fe1\u306b\u4f7f\u7528\u3059\u308b\u8d64\u5916\u7dda\u53d7\u4fe1\u30a8\u30f3\u30c6\u30a3\u30c6\u30a3\u3002"
+                },
+                "description": "LG \u30c7\u30d0\u30a4\u30b9\u304c\u4f7f\u7528\u3059\u308b\u8d64\u5916\u7dda\u30a8\u30f3\u30c6\u30a3\u30c6\u30a3\u3092\u5909\u66f4\u3057\u307e\u3059\u3002\u30a8\u30a2\u30b3\u30f3\u306e\u5834\u5408\u306f\u3001\u5bfe\u5fdc\u30e2\u30fc\u30c9\u3082\u5909\u66f4\u3067\u304d\u307e\u3059\u3002",
+                "title": "LG \u30c7\u30d0\u30a4\u30b9\u306e\u518d\u8a2d\u5b9a"
+            },
+            "tv": {
+                "data": {
+                    "infrared_entity_id": "\u8d64\u5916\u7dda\u9001\u4fe1\u6a5f",
+                    "infrared_receiver_entity_id": "\u8d64\u5916\u7dda\u53d7\u4fe1\u6a5f"
+                },
+                "data_description": {
+                    "infrared_entity_id": "\u30b3\u30de\u30f3\u30c9\u9001\u4fe1\u306b\u4f7f\u7528\u3059\u308b\u8d64\u5916\u7dda\u9001\u4fe1\u6a5f\u3002",
+                    "infrared_receiver_entity_id": "\u4fe1\u53f7\u306e\u53d7\u4fe1\u306b\u4f7f\u7528\u3059\u308b\u8d64\u5916\u7dda\u53d7\u4fe1\u30a8\u30f3\u30c6\u30a3\u30c6\u30a3\u3002"
+                },
+                "description": "\u304a\u4f7f\u3044\u306eLG\u30c6\u30ec\u30d3\u3067\u4f7f\u7528\u3059\u308b\u8d64\u5916\u7dda\u9001\u4fe1\u6a5f\u307e\u305f\u306f\u53d7\u4fe1\u6a5f\u3092\u3001\u5c11\u306a\u304f\u3068\u30821\u3064\u9078\u629e\u3057\u3066\u304f\u3060\u3055\u3044\u3002",
+                "title": "LG\u30c6\u30ec\u30d3\u306e\u8a2d\u5b9a"
+            },
+            "user": {
+                "description": "\u30bb\u30c3\u30c8\u30a2\u30c3\u30d7\u3059\u308bLG\u30c7\u30d0\u30a4\u30b9\u306e\u7a2e\u985e\u3092\u9078\u629e\u3057\u307e\u3059\u3002",
+                "menu_options": {
+                    "ac": "\u30a8\u30a2\u30b3\u30f3",
+                    "home_theater": "\u30db\u30fc\u30e0\u30b7\u30a2\u30bf\u30fc",
+                    "tv": "TV"
+                },
+                "title": "LG\u8d64\u5916\u7dda\u30ea\u30e2\u30b3\u30f3\u306e\u8a2d\u5b9a"
+            }
+        }
+    },
+    "entity": {
+        "button": {
+            "ai_convertible": {
+                "name": "AI\u30e2\u30fc\u30c9"
+            },
+            "app": {
+                "name": "\u30a2\u30d7\u30ea"
+            },
+            "asterisk": {
+                "name": "\u30a2\u30b9\u30bf\u30ea\u30b9\u30af"
+            },
+            "audio": {
+                "name": "\u30d3\u30fc\u30d7\u97f3\u5207\u308a\u66ff\u3048"
+            },
+            "audio_description": {
+                "name": "\u97f3\u58f0\u89e3\u8aac"
+            },
+            "audio_track": {
+                "name": "\u97f3\u58f0\u30c8\u30e9\u30c3\u30af"
+            },
+            "auto_config": {
+                "name": "\u81ea\u52d5\u8a2d\u5b9a"
+            },
+            "av_mode": {
+                "name": "AV\u30e2\u30fc\u30c9"
+            },
+            "back": {
+                "name": "\u623b\u308b"
+            },
+            "blue": {
+                "name": "\u9752"
+            },
+            "channel_list": {
+                "name": "\u30c1\u30e3\u30f3\u30cd\u30eb\u4e00\u89a7"
+            },
+            "clear": {
+                "name": "\u30af\u30ea\u30a2"
+            },
+            "dash": {
+                "name": "\u30c0\u30c3\u30b7\u30e5"
+            },
+            "diagnose": {
+                "name": "\u8a3a\u65ad\u3059\u308b"
+            },
+            "disc_menu": {
+                "name": "\u30c7\u30a3\u30b9\u30af\u30e1\u30cb\u30e5\u30fc"
+            },
+            "down": {
+                "name": "\u4e0b"
+            },
+            "eco": {
+                "name": "\u30a8\u30b3\u30e2\u30fc\u30c9"
+            },
+            "exit": {
+                "name": "Exit"
+            },
+            "fast_forward": {
+                "name": "\u65e9\u9001\u308a"
+            },
+            "favorite": {
+                "name": "\u304a\u6c17\u306b\u5165\u308a"
+            },
+            "flashback": {
+                "name": "\u30d5\u30e9\u30c3\u30b7\u30e5\u30d0\u30c3\u30af"
+            },
+            "green": {
+                "name": "\u7dd1"
+            },
+            "guide": {
+                "name": "\u30ac\u30a4\u30c9"
+            },
+            "hdmi_1": {
+                "name": "HDMI 1"
+            },
+            "hdmi_2": {
+                "name": "HDMI 2"
+            },
+            "hdmi_3": {
+                "name": "HDMI 3"
+            },
+            "hdmi_4": {
+                "name": "HDMI 4"
+            },
+            "home": {
+                "name": "Home"
+            },
+            "info": {
+                "name": "Info"
+            },
+            "input": {
+                "name": "\u5165\u529b"
+            },
+            "jet": {
+                "name": "\u30b8\u30a7\u30c3\u30c8\u30e2\u30fc\u30c9"
+            },
+            "left": {
+                "name": "\u5de6"
+            },
+            "light": {
+                "name": "\u30e9\u30a4\u30c8\u5207\u308a\u66ff\u3048"
+            },
+            "live_menu": {
+                "name": "\u30e9\u30a4\u30d6\u30e1\u30cb\u30e5\u30fc"
+            },
+            "menu": {
+                "name": "\u30e1\u30cb\u30e5\u30fc"
+            },
+            "my_apps": {
+                "name": "\u30de\u30a4\u30a2\u30d7\u30ea"
+            },
+            "num_0": {
+                "name": "Number 0"
+            },
+            "num_1": {
+                "name": "Number 1"
+            },
+            "num_2": {
+                "name": "Number 2"
+            },
+            "num_3": {
+                "name": "Number 3"
+            },
+            "num_4": {
+                "name": "Number 4"
+            },
+            "num_5": {
+                "name": "Number 5"
+            },
+            "num_6": {
+                "name": "Number 6"
+            },
+            "num_7": {
+                "name": "Number 7"
+            },
+            "num_8": {
+                "name": "Number 8"
+            },
+            "num_9": {
+                "name": "Number 9"
+            },
+            "ok": {
+                "name": "OK"
+            },
+            "open_close": {
+                "name": "\u958b\u304f\uff0f\u9589\u3058\u308b"
+            },
+            "optical_tv_sound": {
+                "name": "\u5149\uff0f\u30c6\u30ec\u30d3\u97f3\u58f0"
+            },
+            "picture_mode": {
+                "name": "\u30d4\u30af\u30c1\u30e3\u30fc\u30e2\u30fc\u30c9"
+            },
+            "pip": {
+                "name": "\u30d4\u30af\u30c1\u30e3\u30fc\u30a4\u30f3\u30d4\u30af\u30c1\u30e3\u30fc"
+            },
+            "power": {
+                "name": "\u96fb\u6e90"
+            },
+            "power_off": {
+                "name": "\u96fb\u6e90\u30aa\u30d5"
+            },
+            "power_on": {
+                "name": "\u96fb\u6e90\u30aa\u30f3"
+            },
+            "program_guide": {
+                "name": "\u756a\u7d44\u8868"
+            },
+            "recent": {
+                "name": "\u5c65\u6b74"
+            },
+            "record": {
+                "name": "\u9332\u753b"
+            },
+            "red": {
+                "name": "\u8d64"
+            },
+            "repeat": {
+                "name": "\u30ea\u30d4\u30fc\u30c8"
+            },
+            "rewind": {
+                "name": "\u65e9\u623b\u3057"
+            },
+            "right": {
+                "name": "\u53f3"
+            },
+            "simplink": {
+                "name": "SIMPLINK"
+            },
+            "sleep": {
+                "name": "\u30b9\u30ea\u30fc\u30d7"
+            },
+            "sound_effect": {
+                "name": "\u52b9\u679c\u97f3"
+            },
+            "sound_mode": {
+                "name": "\u30b5\u30a6\u30f3\u30c9\u30e2\u30fc\u30c9"
+            },
+            "speaker_level": {
+                "name": "\u30b9\u30d4\u30fc\u30ab\u30fc\u30ec\u30d9\u30eb"
+            },
+            "subtitle": {
+                "name": "\u5b57\u5e55"
+            },
+            "swing_v_toggle": {
+                "name": "\u5782\u76f4\u30b9\u30a4\u30f3\u30b0\u5207\u308a\u66ff\u3048"
+            },
+            "text_option": {
+                "name": "\u6587\u5b57\u653e\u9001\u30aa\u30d7\u30b7\u30e7\u30f3"
+            },
+            "three_d": {
+                "name": "3D"
+            },
+            "title_popup": {
+                "name": "\u30bf\u30a4\u30c8\u30eb\uff0f\u30dd\u30c3\u30d7\u30a2\u30c3\u30d7"
+            },
+            "tv": {
+                "name": "TV"
+            },
+            "tv_pc": {
+                "name": "TV/PC"
+            },
+            "up": {
+                "name": "\u4e0a"
+            },
+            "user_guide": {
+                "name": "\u30e6\u30fc\u30b6\u30fc\u30ac\u30a4\u30c9"
+            },
+            "viraat": {
+                "name": "Viraat\u30e2\u30fc\u30c9"
+            },
+            "wifi": {
+                "name": "Wi-Fi\u306e\u30da\u30a2\u30ea\u30f3\u30b0\u3092\u958b\u59cb\u3059\u308b"
+            },
+            "yellow": {
+                "name": "\u9ec4"
+            }
+        },
+        "climate": {
+            "lg_ac": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "medium_high": "\u4e2d\u9ad8",
+                            "medium_low": "\u4e2d\u4f4e",
+                            "quiet": "\u9759\u97f3"
+                        }
+                    },
+                    "swing_horizontal_mode": {
+                        "state": {
+                            "left": "\u5de6\u5411\u304d",
+                            "left_half": "\u5de6\u534a\u5206\u30b9\u30a4\u30f3\u30b0",
+                            "middle": "\u4e2d\u592e",
+                            "middle_left": "\u3084\u3084\u5de6\u5411\u304d",
+                            "off": "\u30aa\u30d5",
+                            "swing": "\u30b9\u30a4\u30f3\u30b0"
+                        }
+                    },
+                    "swing_mode": {
+                        "state": {
+                            "high": "\u9ad8",
+                            "highest": "\u6700\u4e0a\u5411\u304d",
+                            "low": "\u4e0b\u5411\u304d",
+                            "lowest": "\u6700\u4e0b\u5411\u304d",
+                            "middle_high": "\u3084\u3084\u4e0a\u5411\u304d",
+                            "middle_low": "\u3084\u3084\u4e0b\u5411\u304d",
+                            "off": "\u30aa\u30d5",
+                            "swing": "\u30b9\u30a4\u30f3\u30b0"
+                        }
+                    }
+                }
+            }
+        },
+        "event": {
+            "received_command": {
+                "name": "\u53d7\u4fe1\u3057\u305f\u30b3\u30de\u30f3\u30c9",
+                "state_attributes": {
+                    "event_type": {
+                        "state": {
+                            "app": "\u30a2\u30d7\u30ea",
+                            "aspect": "\u30a2\u30b9\u30da\u30af\u30c8",
+                            "audio_description": "\u97f3\u58f0\u89e3\u8aac",
+                            "auto_config": "\u81ea\u52d5\u8a2d\u5b9a",
+                            "av_mode": "AV\u30e2\u30fc\u30c9",
+                            "back": "\u623b\u308b",
+                            "blue": "\u9752",
+                            "channel_down": "\u30c1\u30e3\u30f3\u30cd\u30eb\u4e0b",
+                            "channel_list": "\u30c1\u30e3\u30f3\u30cd\u30eb\u4e00\u89a7",
+                            "channel_up": "\u30c1\u30e3\u30f3\u30cd\u30eb\u4e0a",
+                            "dash": "\u30c0\u30c3\u30b7\u30e5",
+                            "down": "\u4e0b",
+                            "exit": "Exit",
+                            "ez_adjust": "EZ\u30a2\u30b8\u30e3\u30b9\u30c8",
+                            "fast_forward": "\u65e9\u9001\u308a",
+                            "favorite": "\u304a\u6c17\u306b\u5165\u308a",
+                            "flashback": "\u30d5\u30e9\u30c3\u30b7\u30e5\u30d0\u30c3\u30af",
+                            "green": "\u7dd1",
+                            "guide": "\u30ac\u30a4\u30c9",
+                            "hdmi_1": "HDMI 1",
+                            "hdmi_2": "HDMI 2",
+                            "hdmi_3": "HDMI 3",
+                            "hdmi_4": "HDMI 4",
+                            "home": "Home",
+                            "in_start": "\u958b\u59cb\u6642",
+                            "info": "Info",
+                            "input": "\u5165\u529b",
+                            "left": "\u5de6",
+                            "list": "\u30ea\u30b9\u30c8",
+                            "live_menu": "\u30e9\u30a4\u30d6\u30e1\u30cb\u30e5\u30fc",
+                            "menu": "\u30e1\u30cb\u30e5\u30fc",
+                            "mute": "\u30df\u30e5\u30fc\u30c8",
+                            "my_apps": "\u30de\u30a4\u30a2\u30d7\u30ea",
+                            "num_0": "Number 0",
+                            "num_1": "Number 1",
+                            "num_2": "Number 2",
+                            "num_3": "Number 3",
+                            "num_4": "Number 4",
+                            "num_5": "Number 5",
+                            "num_6": "Number 6",
+                            "num_7": "Number 7",
+                            "num_8": "Number 8",
+                            "num_9": "Number 9",
+                            "ok": "OK",
+                            "pause": "\u4e00\u6642\u505c\u6b62",
+                            "picture_mode": "\u30d4\u30af\u30c1\u30e3\u30fc\u30e2\u30fc\u30c9",
+                            "pip": "\u30d4\u30af\u30c1\u30e3\u30fc\u30a4\u30f3\u30d4\u30af\u30c1\u30e3\u30fc",
+                            "play": "\u518d\u751f",
+                            "power": "\u96fb\u6e90",
+                            "power_off": "\u96fb\u6e90\u30aa\u30d5",
+                            "power_on": "\u96fb\u6e90\u30aa\u30f3",
+                            "program_guide": "\u756a\u7d44\u8868",
+                            "recent": "\u5c65\u6b74",
+                            "record": "\u9332\u753b",
+                            "red": "\u8d64",
+                            "rewind": "\u65e9\u623b\u3057",
+                            "right": "\u53f3",
+                            "sap": "\u526f\u97f3\u58f0",
+                            "settings": "\u8a2d\u5b9a",
+                            "simplink": "SIMPLINK",
+                            "sleep": "\u30b9\u30ea\u30fc\u30d7",
+                            "sound_mode": "\u30b5\u30a6\u30f3\u30c9\u30e2\u30fc\u30c9",
+                            "stop": "\u505c\u6b62",
+                            "subtitle": "\u5b57\u5e55",
+                            "text": "\u30c6\u30ad\u30b9\u30c8",
+                            "text_option": "\u6587\u5b57\u653e\u9001\u30aa\u30d7\u30b7\u30e7\u30f3",
+                            "three_d": "3D",
+                            "tv": "TV",
+                            "tv_pc": "TV/PC",
+                            "unknown": "\u4e0d\u660e",
+                            "up": "\u4e0a",
+                            "user_guide": "\u30e6\u30fc\u30b6\u30fc\u30ac\u30a4\u30c9",
+                            "volume_down": "\u97f3\u91cf\u30c0\u30a6\u30f3",
+                            "volume_up": "\u97f3\u91cf\u30a2\u30c3\u30d7",
+                            "yellow": "\u9ec4"
+                        }
+                    }
+                }
+            }
+        },
+        "select": {
+            "energy_limit": {
+                "name": "\u30a8\u30cd\u30eb\u30ae\u30fc\u5236\u9650",
+                "state": {
+                    "40": "40%",
+                    "60": "60%",
+                    "80": "80%",
+                    "off": "\u30aa\u30d5"
+                }
+            }
+        },
+        "switch": {
+            "auto_clean": {
+                "name": "\u81ea\u52d5\u30af\u30ea\u30fc\u30f3"
+            },
+            "ion_generator": {
+                "name": "\u30a4\u30aa\u30f3\u767a\u751f\u5668"
+            }
+        }
+    },
+    "selector": {
+        "hvac_modes": {
+            "options": {
+                "cool": "\u51b7\u623f",
+                "dry": "\u9664\u6e7f",
+                "fan_only": "\u9001\u98a8",
+                "heat": "\u6696\u623f"
+            }
+        }
+    }
+}

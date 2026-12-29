@@ -1,0 +1,465 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Ez az LG eszk\u00f6z m\u00e1r be van \u00e1ll\u00edtva ezzel az infrav\u00f6r\u00f6s entit\u00e1ssal.",
+            "no_infrared_emitters": "Nem tal\u00e1lhat\u00f3 infrav\u00f6r\u00f6s jelad\u00f3 entit\u00e1s. K\u00e9rj\u00fck, el\u0151sz\u00f6r \u00e1ll\u00edtson be egy infrav\u00f6r\u00f6s eszk\u00f6zt.",
+            "no_infrared_entities": "Nem tal\u00e1lhat\u00f3 infrav\u00f6r\u00f6s entit\u00e1s. K\u00e9rj\u00fck, el\u0151sz\u00f6r \u00e1ll\u00edtson be egy infrav\u00f6r\u00f6s eszk\u00f6zt."
+        },
+        "error": {
+            "missing_infrared_entity": "V\u00e1lasszon ki egy infrav\u00f6r\u00f6s jelad\u00f3t vagy vev\u0151t.",
+            "no_hvac_modes": "V\u00e1lasszon ki legal\u00e1bb egy t\u00e1mogatott \u00fczemm\u00f3dot."
+        },
+        "step": {
+            "ac": {
+                "data": {
+                    "hvac_modes": "T\u00e1mogatott \u00fczemm\u00f3dok",
+                    "infrared_entity_id": "Infrav\u00f6r\u00f6s jelad\u00f3",
+                    "infrared_receiver_entity_id": "Infrav\u00f6r\u00f6s vev\u0151"
+                },
+                "data_description": {
+                    "hvac_modes": "V\u00e1lassza ki a kl\u00edmaberendez\u00e9se \u00e1ltal t\u00e1mogatott \u00fczemm\u00f3dokat. A f\u0171t\u00e9s nem \u00e9rhet\u0151 el minden modellen.",
+                    "infrared_entity_id": "A parancsok k\u00fcld\u00e9s\u00e9hez haszn\u00e1land\u00f3 infrav\u00f6r\u00f6s jelad\u00f3 entit\u00e1s.",
+                    "infrared_receiver_entity_id": "Opcion\u00e1lis \u2013 lehet\u0151v\u00e9 teszi, hogy az integr\u00e1ci\u00f3 friss\u00edtse az \u00e1llapotot, amikor a fizikai t\u00e1vir\u00e1ny\u00edt\u00f3t haszn\u00e1lj\u00e1k."
+                },
+                "description": "V\u00e1lasszon ki egy infrav\u00f6r\u00f6s ad\u00f3t \u00e9s az LG kl\u00edmaberendez\u00e9se \u00e1ltal t\u00e1mogatott \u00fczemm\u00f3dokat.",
+                "title": "LG kl\u00edma be\u00e1ll\u00edt\u00e1sa"
+            },
+            "home_theater": {
+                "data": {
+                    "infrared_entity_id": "Infrav\u00f6r\u00f6s jelad\u00f3"
+                },
+                "data_description": {
+                    "infrared_entity_id": "A parancsok k\u00fcld\u00e9s\u00e9hez haszn\u00e1land\u00f3 infrav\u00f6r\u00f6s jelad\u00f3 entit\u00e1s."
+                },
+                "description": "V\u00e1lassza ki az LG h\u00e1zimozirendszerhez haszn\u00e1lni k\u00edv\u00e1nt infrav\u00f6r\u00f6s jelad\u00f3t.",
+                "title": "LG h\u00e1zimozirendszer be\u00e1ll\u00edt\u00e1sa"
+            },
+            "reconfigure": {
+                "data": {
+                    "hvac_modes": "T\u00e1mogatott \u00fczemm\u00f3dok",
+                    "infrared_entity_id": "Infrav\u00f6r\u00f6s jelad\u00f3",
+                    "infrared_receiver_entity_id": "Infrav\u00f6r\u00f6s vev\u0151"
+                },
+                "data_description": {
+                    "hvac_modes": "V\u00e1lassza ki a kl\u00edmaberendez\u00e9se \u00e1ltal t\u00e1mogatott \u00fczemm\u00f3dokat. A f\u0171t\u00e9s nem \u00e9rhet\u0151 el minden modellen.",
+                    "infrared_entity_id": "A parancsok k\u00fcld\u00e9s\u00e9hez haszn\u00e1land\u00f3 infrav\u00f6r\u00f6s jelad\u00f3 entit\u00e1s.",
+                    "infrared_receiver_entity_id": "A jelek fogad\u00e1s\u00e1hoz haszn\u00e1land\u00f3 infrav\u00f6r\u00f6s vev\u0151 entit\u00e1s."
+                },
+                "description": "M\u00f3dos\u00edthatja az LG eszk\u00f6z \u00e1ltal haszn\u00e1lt infrav\u00f6r\u00f6s entit\u00e1sokat. Kl\u00edmaberendez\u00e9s eset\u00e9n a t\u00e1mogatott m\u00f3dokat is megv\u00e1ltoztathatja.",
+                "title": "LG eszk\u00f6z \u00fajrakonfigur\u00e1l\u00e1sa"
+            },
+            "tv": {
+                "data": {
+                    "infrared_entity_id": "Infrav\u00f6r\u00f6s jelad\u00f3",
+                    "infrared_receiver_entity_id": "Infrav\u00f6r\u00f6s vev\u0151"
+                },
+                "data_description": {
+                    "infrared_entity_id": "A parancsok k\u00fcld\u00e9s\u00e9hez haszn\u00e1land\u00f3 infrav\u00f6r\u00f6s jelad\u00f3 entit\u00e1s.",
+                    "infrared_receiver_entity_id": "A jelek fogad\u00e1s\u00e1hoz haszn\u00e1land\u00f3 infrav\u00f6r\u00f6s vev\u0151 entit\u00e1s."
+                },
+                "description": "V\u00e1lasszon ki legal\u00e1bb egy infrav\u00f6r\u00f6s ad\u00f3t vagy vev\u0151t, amelyet az LG TV-hez szeretne haszn\u00e1lni.",
+                "title": "LG TV be\u00e1ll\u00edt\u00e1sa"
+            },
+            "user": {
+                "description": "V\u00e1lassza ki a be\u00e1ll\u00edtani k\u00edv\u00e1nt LG eszk\u00f6z t\u00edpus\u00e1t.",
+                "menu_options": {
+                    "ac": "Kl\u00edmaberendez\u00e9s",
+                    "home_theater": "H\u00e1zimozi",
+                    "tv": "TV"
+                },
+                "title": "LG IR t\u00e1vvez\u00e9rl\u0151 be\u00e1ll\u00edt\u00e1sa"
+            }
+        }
+    },
+    "entity": {
+        "button": {
+            "ai_convertible": {
+                "name": "AI m\u00f3d"
+            },
+            "app": {
+                "name": "Alkalmaz\u00e1s"
+            },
+            "asterisk": {
+                "name": "Csillag"
+            },
+            "audio": {
+                "name": "Hangjelz\u00e9s be/ki"
+            },
+            "audio_description": {
+                "name": "Hangle\u00edr\u00e1s"
+            },
+            "audio_track": {
+                "name": "Hangs\u00e1v"
+            },
+            "auto_config": {
+                "name": "Automatikus be\u00e1ll\u00edt\u00e1s"
+            },
+            "av_mode": {
+                "name": "AV m\u00f3d"
+            },
+            "back": {
+                "name": "Vissza"
+            },
+            "blue": {
+                "name": "K\u00e9k"
+            },
+            "channel_list": {
+                "name": "Csatornalista"
+            },
+            "clear": {
+                "name": "T\u00f6rl\u00e9s"
+            },
+            "dash": {
+                "name": "K\u00f6t\u0151jel"
+            },
+            "diagnose": {
+                "name": "Diagnosztika"
+            },
+            "disc_menu": {
+                "name": "Lemezmen\u00fc"
+            },
+            "down": {
+                "name": "Le"
+            },
+            "eco": {
+                "name": "\u00d6ko m\u00f3d"
+            },
+            "exit": {
+                "name": "Kil\u00e9p\u00e9s"
+            },
+            "fast_forward": {
+                "name": "El\u0151reteker\u00e9s"
+            },
+            "favorite": {
+                "name": "Kedvenc"
+            },
+            "flashback": {
+                "name": "El\u0151z\u0151 csatorna"
+            },
+            "green": {
+                "name": "Z\u00f6ld"
+            },
+            "guide": {
+                "name": "M\u0171sor\u00fajs\u00e1g"
+            },
+            "hdmi_1": {
+                "name": "HDMI 1"
+            },
+            "hdmi_2": {
+                "name": "HDMI 2"
+            },
+            "hdmi_3": {
+                "name": "HDMI 3"
+            },
+            "hdmi_4": {
+                "name": "HDMI 4"
+            },
+            "home": {
+                "name": "F\u0151oldal"
+            },
+            "info": {
+                "name": "Inform\u00e1ci\u00f3"
+            },
+            "input": {
+                "name": "Bemenet"
+            },
+            "jet": {
+                "name": "Jet m\u00f3d"
+            },
+            "left": {
+                "name": "Bal"
+            },
+            "light": {
+                "name": "L\u00e1mpa be/ki"
+            },
+            "live_menu": {
+                "name": "Live men\u00fc"
+            },
+            "menu": {
+                "name": "Men\u00fc"
+            },
+            "my_apps": {
+                "name": "Alkalmaz\u00e1saim"
+            },
+            "num_0": {
+                "name": "0-s sz\u00e1m"
+            },
+            "num_1": {
+                "name": "1-es sz\u00e1m"
+            },
+            "num_2": {
+                "name": "2-es sz\u00e1m"
+            },
+            "num_3": {
+                "name": "3-as sz\u00e1m"
+            },
+            "num_4": {
+                "name": "4-es sz\u00e1m"
+            },
+            "num_5": {
+                "name": "5-\u00f6s sz\u00e1m"
+            },
+            "num_6": {
+                "name": "6-os sz\u00e1m"
+            },
+            "num_7": {
+                "name": "7-es sz\u00e1m"
+            },
+            "num_8": {
+                "name": "8-as sz\u00e1m"
+            },
+            "num_9": {
+                "name": "9-es sz\u00e1m"
+            },
+            "ok": {
+                "name": "OK"
+            },
+            "open_close": {
+                "name": "Nyit\u00e1s/z\u00e1r\u00e1s"
+            },
+            "optical_tv_sound": {
+                "name": "Optikai/TV-hang"
+            },
+            "picture_mode": {
+                "name": "K\u00e9pm\u00f3d"
+            },
+            "pip": {
+                "name": "K\u00e9p a k\u00e9pben"
+            },
+            "power": {
+                "name": "Bekapcsol\u00e1s"
+            },
+            "power_off": {
+                "name": "Kikapcsol\u00e1s"
+            },
+            "power_on": {
+                "name": "Bekapcsol\u00e1s"
+            },
+            "program_guide": {
+                "name": "M\u0171sor\u00fajs\u00e1g"
+            },
+            "recent": {
+                "name": "Legut\u00f3bbiak"
+            },
+            "record": {
+                "name": "Felv\u00e9tel"
+            },
+            "red": {
+                "name": "Piros"
+            },
+            "repeat": {
+                "name": "Ism\u00e9tl\u00e9s"
+            },
+            "rewind": {
+                "name": "Visszateker\u00e9s"
+            },
+            "right": {
+                "name": "Jobbra"
+            },
+            "simplink": {
+                "name": "SIMPLINK"
+            },
+            "sleep": {
+                "name": "Elalv\u00e1sid\u0151z\u00edt\u0151"
+            },
+            "sound_effect": {
+                "name": "Hangeffekt"
+            },
+            "sound_mode": {
+                "name": "Hangm\u00f3d"
+            },
+            "speaker_level": {
+                "name": "Hangsz\u00f3r\u00f3 szintje"
+            },
+            "subtitle": {
+                "name": "Felirat"
+            },
+            "swing_v_toggle": {
+                "name": "F\u00fcgg\u0151leges leng\u00e9s be/ki"
+            },
+            "text_option": {
+                "name": "Teletext opci\u00f3"
+            },
+            "three_d": {
+                "name": "3D"
+            },
+            "title_popup": {
+                "name": "C\u00edm/felugr\u00f3 men\u00fc"
+            },
+            "tv": {
+                "name": "TV"
+            },
+            "tv_pc": {
+                "name": "TV/PC"
+            },
+            "up": {
+                "name": "Fel"
+            },
+            "user_guide": {
+                "name": "Haszn\u00e1lati \u00fatmutat\u00f3"
+            },
+            "viraat": {
+                "name": "Viraat m\u00f3d"
+            },
+            "wifi": {
+                "name": "Wi-Fi p\u00e1ros\u00edt\u00e1s ind\u00edt\u00e1sa"
+            },
+            "yellow": {
+                "name": "S\u00e1rga"
+            }
+        },
+        "climate": {
+            "lg_ac": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "medium_high": "K\u00f6zepesen magas",
+                            "medium_low": "K\u00f6zepesen alacsony",
+                            "quiet": "Csendes"
+                        }
+                    },
+                    "swing_horizontal_mode": {
+                        "state": {
+                            "left": "Bal",
+                            "left_half": "Bal f\u00e9l",
+                            "middle": "K\u00f6z\u00e9p",
+                            "middle_left": "K\u00f6z\u00e9pbal",
+                            "middle_right": "K\u00f6z\u00e9pjobb",
+                            "off": "Ki",
+                            "right": "Jobb",
+                            "right_half": "Jobb f\u00e9l",
+                            "swing": "Leng\u00e9s"
+                        }
+                    },
+                    "swing_mode": {
+                        "state": {
+                            "high": "Magas",
+                            "highest": "Legmagasabb",
+                            "low": "Alacsony",
+                            "lowest": "Legals\u00f3",
+                            "middle_high": "K\u00f6z\u00e9p-fels\u0151",
+                            "middle_low": "K\u00f6z\u00e9p-als\u00f3",
+                            "off": "Ki",
+                            "swing": "Leng\u00e9s"
+                        }
+                    }
+                }
+            }
+        },
+        "event": {
+            "received_command": {
+                "name": "Fogadott parancs",
+                "state_attributes": {
+                    "event_type": {
+                        "state": {
+                            "app": "Alkalmaz\u00e1s",
+                            "aspect": "K\u00e9par\u00e1ny",
+                            "audio_description": "Hangle\u00edr\u00e1s",
+                            "auto_config": "Automatikus be\u00e1ll\u00edt\u00e1s",
+                            "av_mode": "AV m\u00f3d",
+                            "back": "Vissza",
+                            "blue": "K\u00e9k",
+                            "channel_down": "Csatorna le",
+                            "channel_list": "Csatornalista",
+                            "channel_up": "Csatorna fel",
+                            "dash": "K\u00f6t\u0151jel",
+                            "down": "Le",
+                            "exit": "Kil\u00e9p\u00e9s",
+                            "ez_adjust": "EZ be\u00e1ll\u00edt\u00e1s",
+                            "fast_forward": "Gyors el\u0151reteker\u00e9s",
+                            "favorite": "Kedvenc",
+                            "flashback": "El\u0151z\u0151 csatorna",
+                            "green": "Z\u00f6ld",
+                            "guide": "M\u0171sor\u00fajs\u00e1g",
+                            "hdmi_1": "HDMI 1",
+                            "hdmi_2": "HDMI 2",
+                            "hdmi_3": "HDMI 3",
+                            "hdmi_4": "HDMI 4",
+                            "home": "F\u0151oldal",
+                            "in_start": "Ind\u00edt\u00e1s",
+                            "info": "Inform\u00e1ci\u00f3",
+                            "input": "Bemenet",
+                            "left": "Bal",
+                            "list": "Lista",
+                            "live_menu": "Live men\u00fc",
+                            "menu": "Men\u00fc",
+                            "mute": "N\u00e9m\u00edt\u00e1s",
+                            "my_apps": "Alkalmaz\u00e1saim",
+                            "num_0": "0-s sz\u00e1m",
+                            "num_1": "1-es sz\u00e1m",
+                            "num_2": "2-es sz\u00e1m",
+                            "num_3": "3-as sz\u00e1m",
+                            "num_4": "4-es sz\u00e1m",
+                            "num_5": "5-\u00f6s sz\u00e1m",
+                            "num_6": "6-os sz\u00e1m",
+                            "num_7": "7-es sz\u00e1m",
+                            "num_8": "8-as sz\u00e1m",
+                            "num_9": "9-es sz\u00e1m",
+                            "ok": "OK",
+                            "pause": "Sz\u00fcnet",
+                            "picture_mode": "K\u00e9pm\u00f3d",
+                            "pip": "K\u00e9p a k\u00e9pben",
+                            "play": "Lej\u00e1tsz\u00e1s",
+                            "power": "Bekapcsol\u00e1s",
+                            "power_off": "Kikapcsol\u00e1s",
+                            "power_on": "Bekapcsol\u00e1s",
+                            "program_guide": "M\u0171sor\u00fajs\u00e1g",
+                            "recent": "Legut\u00f3bbiak",
+                            "record": "Felv\u00e9tel",
+                            "red": "Piros",
+                            "rewind": "Visszateker\u00e9s",
+                            "right": "Jobbra",
+                            "sap": "SAP",
+                            "settings": "Be\u00e1ll\u00edt\u00e1sok",
+                            "simplink": "SIMPLINK",
+                            "sleep": "Elalv\u00e1sid\u0151z\u00edt\u0151",
+                            "sound_mode": "Hangm\u00f3d",
+                            "stop": "Le\u00e1ll\u00edt\u00e1s",
+                            "subtitle": "Felirat",
+                            "text": "Sz\u00f6veg",
+                            "text_option": "Teletext opci\u00f3",
+                            "three_d": "3D",
+                            "tv": "TV",
+                            "tv_pc": "TV/PC",
+                            "unknown": "Ismeretlen",
+                            "up": "Fel",
+                            "user_guide": "Haszn\u00e1lati \u00fatmutat\u00f3",
+                            "volume_down": "Hanger\u0151 le",
+                            "volume_up": "Hanger\u0151 fel",
+                            "yellow": "S\u00e1rga"
+                        }
+                    }
+                }
+            }
+        },
+        "select": {
+            "energy_limit": {
+                "name": "Energiakorl\u00e1t",
+                "state": {
+                    "40": "40%",
+                    "60": "60%",
+                    "80": "80%",
+                    "off": "Ki"
+                }
+            }
+        },
+        "switch": {
+            "auto_clean": {
+                "name": "Automatikus tiszt\u00edt\u00e1s"
+            },
+            "ion_generator": {
+                "name": "Ioniz\u00e1tor"
+            }
+        }
+    },
+    "selector": {
+        "hvac_modes": {
+            "options": {
+                "cool": "H\u0171t\u00e9s",
+                "dry": "Sz\u00e1r\u00edt\u00e1s",
+                "fan_only": "Csak ventil\u00e1tor",
+                "heat": "F\u0171t\u00e9s"
+            }
+        }
+    }
+}

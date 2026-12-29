@@ -1,0 +1,19 @@
+{
+  "domain": "lg_infrared",
+  "name": "LG Infrared + SmartThinQ Sync",
+  "codeowners": [
+    "@ceinmart"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "infrared"
+  ],
+  "after_dependencies": [
+    "smartthinq_sensors"
+  ],
+  "documentation": "https://github.com/ceinmart/ha-lg-infrared-sync",
+  "integration_type": "device",
+  "iot_class": "assumed_state",
+  "issue_tracker": "https://github.com/ceinmart/ha-lg-infrared-sync/issues",
+  "version": "0.1.0"
+}

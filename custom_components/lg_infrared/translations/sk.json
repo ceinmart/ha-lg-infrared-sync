@@ -1,0 +1,465 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Toto zariadenie LG u\u017e bolo nakonfigurovan\u00e9 s touto IR entitou.",
+            "no_infrared_emitters": "Nena\u0161li sa \u017eiadne entity IR vysiela\u010da. Najprv nastavte IR zariadenie.",
+            "no_infrared_entities": "Nena\u0161li sa \u017eiadne IR zariadenia. Najsk\u00f4r pros\u00edm nastavte IR zariadenie."
+        },
+        "error": {
+            "missing_infrared_entity": "Vyberte IR vysiela\u010d alebo prij\u00edma\u010d.",
+            "no_hvac_modes": "Vyberte aspo\u0148 jeden podporovan\u00fd re\u017eim."
+        },
+        "step": {
+            "ac": {
+                "data": {
+                    "hvac_modes": "Podporovan\u00e9 re\u017eimy",
+                    "infrared_entity_id": "IR vysiela\u010d",
+                    "infrared_receiver_entity_id": "IR prij\u00edma\u010d"
+                },
+                "data_description": {
+                    "hvac_modes": "Vyberte prev\u00e1dzkov\u00e9 re\u017eimy, ktor\u00e9 va\u0161a klimatiza\u010dn\u00e1 jednotka podporuje. Funkcia k\u00farenia nie je k dispoz\u00edcii u v\u0161etk\u00fdch modelov.",
+                    "infrared_entity_id": "Entita IR vysiela\u010da, ktor\u00e1 sa m\u00e1 pou\u017ei\u0165 na odosielanie pr\u00edkazov.",
+                    "infrared_receiver_entity_id": "Volite\u013en\u00e9 \u2014 umo\u017e\u0148uje integr\u00e1cii aktualizova\u0165 stav pri pou\u017eit\u00ed fyzick\u00e9ho dia\u013ekov\u00e9ho ovl\u00e1da\u010da."
+                },
+                "description": "Vyberte IR vysiela\u010d a re\u017eimy, ktor\u00e9 va\u0161a klimatiz\u00e1cia LG podporuje.",
+                "title": "Nastavenie klimatiz\u00e1cie LG"
+            },
+            "home_theater": {
+                "data": {
+                    "infrared_entity_id": "IR vysiela\u010d"
+                },
+                "data_description": {
+                    "infrared_entity_id": "Entita IR vysiela\u010da, ktor\u00e1 sa m\u00e1 pou\u017ei\u0165 na odosielanie pr\u00edkazov."
+                },
+                "description": "Vyberte si IR vysiela\u010d, ktor\u00fd budete pou\u017e\u00edva\u0165 so svoj\u00edm dom\u00e1cim kinom LG.",
+                "title": "Nastavenie dom\u00e1ceho kina LG"
+            },
+            "reconfigure": {
+                "data": {
+                    "hvac_modes": "Podporovan\u00e9 re\u017eimy",
+                    "infrared_entity_id": "IR vysiela\u010d",
+                    "infrared_receiver_entity_id": "IR prij\u00edma\u010d"
+                },
+                "data_description": {
+                    "hvac_modes": "Vyberte prev\u00e1dzkov\u00e9 re\u017eimy, ktor\u00e9 va\u0161a klimatiza\u010dn\u00e1 jednotka podporuje. Funkcia k\u00farenia nie je k dispoz\u00edcii u v\u0161etk\u00fdch modelov.",
+                    "infrared_entity_id": "Entita IR vysiela\u010da, ktor\u00e1 sa m\u00e1 pou\u017ei\u0165 na odosielanie pr\u00edkazov.",
+                    "infrared_receiver_entity_id": "Entita IR prij\u00edma\u010da, ktor\u00e1 sa m\u00e1 pou\u017ei\u0165 na pr\u00edjem sign\u00e1lov."
+                },
+                "description": "Zme\u0148te IR nastavenia, ktor\u00e9 pou\u017e\u00edva va\u0161e zariadenie LG. V pr\u00edpade klimatiz\u00e1cie m\u00f4\u017eete tie\u017e zmeni\u0165 jej podporovan\u00e9 re\u017eimy.",
+                "title": "Prekonfigurova\u0165 zariadenie LG"
+            },
+            "tv": {
+                "data": {
+                    "infrared_entity_id": "IR vysiela\u010d",
+                    "infrared_receiver_entity_id": "IR prij\u00edma\u010d"
+                },
+                "data_description": {
+                    "infrared_entity_id": "Entita IR vysiela\u010da, ktor\u00e1 sa m\u00e1 pou\u017ei\u0165 na odosielanie pr\u00edkazov.",
+                    "infrared_receiver_entity_id": "Entita IR prij\u00edma\u010da, ktor\u00e1 sa m\u00e1 pou\u017ei\u0165 na pr\u00edjem sign\u00e1lov."
+                },
+                "description": "Vyberte aspo\u0148 jeden IR vysiela\u010d alebo prij\u00edma\u010d, ktor\u00fd budete pou\u017e\u00edva\u0165 s telev\u00edzorom LG.",
+                "title": "Nastavenie telev\u00edzora LG"
+            },
+            "user": {
+                "description": "Vyberte typ zariadenia LG, ktor\u00e9 chcete nastavi\u0165.",
+                "menu_options": {
+                    "ac": "Klimatiz\u00e1cia",
+                    "home_theater": "Dom\u00e1ce kino",
+                    "tv": "TV"
+                },
+                "title": "Nastavenie dia\u013ekov\u00e9ho ovl\u00e1da\u010da LG IR"
+            }
+        }
+    },
+    "entity": {
+        "button": {
+            "ai_convertible": {
+                "name": "Re\u017eim AI"
+            },
+            "app": {
+                "name": "App"
+            },
+            "asterisk": {
+                "name": "Hviezdi\u010dka"
+            },
+            "audio": {
+                "name": "Prepn\u00fa\u0165 p\u00edpnutie"
+            },
+            "audio_description": {
+                "name": "Audio popis"
+            },
+            "audio_track": {
+                "name": "Zvukov\u00e1 stopa"
+            },
+            "auto_config": {
+                "name": "Automatick\u00e1 konfigur\u00e1cia"
+            },
+            "av_mode": {
+                "name": "AV re\u017eim"
+            },
+            "back": {
+                "name": "Sp\u00e4\u0165"
+            },
+            "blue": {
+                "name": "Modr\u00e1"
+            },
+            "channel_list": {
+                "name": "Zoznam kan\u00e1lov"
+            },
+            "clear": {
+                "name": "Vymaza\u0165"
+            },
+            "dash": {
+                "name": "Poml\u010dka"
+            },
+            "diagnose": {
+                "name": "Diagnostikova\u0165"
+            },
+            "disc_menu": {
+                "name": "Ponuka disku"
+            },
+            "down": {
+                "name": "Dole"
+            },
+            "eco": {
+                "name": "Re\u017eim Eco"
+            },
+            "exit": {
+                "name": "Ukon\u010di\u0165"
+            },
+            "fast_forward": {
+                "name": "R\u00fdchly posun vpred"
+            },
+            "favorite": {
+                "name": "Ob\u013e\u00faben\u00e9"
+            },
+            "flashback": {
+                "name": "Spomienka"
+            },
+            "green": {
+                "name": "Zelen\u00e1"
+            },
+            "guide": {
+                "name": "Sprievodca"
+            },
+            "hdmi_1": {
+                "name": "HDMI 1"
+            },
+            "hdmi_2": {
+                "name": "HDMI 2"
+            },
+            "hdmi_3": {
+                "name": "HDMI 3"
+            },
+            "hdmi_4": {
+                "name": "HDMI 4"
+            },
+            "home": {
+                "name": "Domov"
+            },
+            "info": {
+                "name": "Info"
+            },
+            "input": {
+                "name": "Vstup"
+            },
+            "jet": {
+                "name": "Re\u017eim Jet"
+            },
+            "left": {
+                "name": "V\u013eavo"
+            },
+            "light": {
+                "name": "Prep\u00edna\u010d svetla"
+            },
+            "live_menu": {
+                "name": "\u017div\u00e9 menu"
+            },
+            "menu": {
+                "name": "Menu"
+            },
+            "my_apps": {
+                "name": "Moje aplik\u00e1cie"
+            },
+            "num_0": {
+                "name": "\u010c\u00edslo 0"
+            },
+            "num_1": {
+                "name": "\u010c\u00edslo 1"
+            },
+            "num_2": {
+                "name": "\u010c\u00edslo 2"
+            },
+            "num_3": {
+                "name": "\u010c\u00edslo 3"
+            },
+            "num_4": {
+                "name": "\u010c\u00edslo 4"
+            },
+            "num_5": {
+                "name": "\u010c\u00edslo 5"
+            },
+            "num_6": {
+                "name": "\u010c\u00edslo 6"
+            },
+            "num_7": {
+                "name": "\u010c\u00edslo 7"
+            },
+            "num_8": {
+                "name": "\u010c\u00edslo 8"
+            },
+            "num_9": {
+                "name": "\u010c\u00edslo 9"
+            },
+            "ok": {
+                "name": "OK"
+            },
+            "open_close": {
+                "name": "Otvori\u0165/zatvori\u0165"
+            },
+            "optical_tv_sound": {
+                "name": "Optick\u00fd/TV zvuk"
+            },
+            "picture_mode": {
+                "name": "Re\u017eim obrazu"
+            },
+            "pip": {
+                "name": "Obraz v obraze (PiP)"
+            },
+            "power": {
+                "name": "Nap\u00e1janie"
+            },
+            "power_off": {
+                "name": "Vypn\u00fa\u0165"
+            },
+            "power_on": {
+                "name": "Zapn\u00fa\u0165"
+            },
+            "program_guide": {
+                "name": "Programov\u00fd sprievodca"
+            },
+            "recent": {
+                "name": "Ned\u00e1vne"
+            },
+            "record": {
+                "name": "Z\u00e1znam"
+            },
+            "red": {
+                "name": "\u010cerven\u00e1"
+            },
+            "repeat": {
+                "name": "Opakova\u0165"
+            },
+            "rewind": {
+                "name": "Preto\u010di\u0165 sp\u00e4\u0165"
+            },
+            "right": {
+                "name": "Vpravo"
+            },
+            "simplink": {
+                "name": "SIMPLINK"
+            },
+            "sleep": {
+                "name": "Sp\u00e1nok"
+            },
+            "sound_effect": {
+                "name": "Zvukov\u00fd efekt"
+            },
+            "sound_mode": {
+                "name": "Re\u017eim zvuku"
+            },
+            "speaker_level": {
+                "name": "\u00darove\u0148 reproduktora"
+            },
+            "subtitle": {
+                "name": "Podtitul"
+            },
+            "swing_v_toggle": {
+                "name": "Prepn\u00fa\u0165 vertik\u00e1lne ot\u00e1\u010danie"
+            },
+            "text_option": {
+                "name": "Mo\u017enos\u0165 teletextu"
+            },
+            "three_d": {
+                "name": "3D"
+            },
+            "title_popup": {
+                "name": "N\u00e1zov/vyskakovacie okno"
+            },
+            "tv": {
+                "name": "TV"
+            },
+            "tv_pc": {
+                "name": "TV/PC"
+            },
+            "up": {
+                "name": "Hore"
+            },
+            "user_guide": {
+                "name": "Pou\u017e\u00edvate\u013esk\u00e1 pr\u00edru\u010dka"
+            },
+            "viraat": {
+                "name": "Re\u017eim Viraat"
+            },
+            "wifi": {
+                "name": "Spusti\u0165 p\u00e1rovanie cez Wi-Fi"
+            },
+            "yellow": {
+                "name": "\u017dlt\u00e1"
+            }
+        },
+        "climate": {
+            "lg_ac": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "medium_high": "Stredne vysok\u00e1",
+                            "medium_low": "Stredne n\u00edzka",
+                            "quiet": "Tich\u00fd"
+                        }
+                    },
+                    "swing_horizontal_mode": {
+                        "state": {
+                            "left": "V\u013eavo",
+                            "left_half": "\u013dav\u00e1 polovica",
+                            "middle": "Stredn\u00fd",
+                            "middle_left": "Stred v\u013eavo",
+                            "middle_right": "Stred vpravo",
+                            "off": "Vypnut\u00fd",
+                            "right": "Vpravo",
+                            "right_half": "Prav\u00e1 polovica",
+                            "swing": "V\u00fdkyv"
+                        }
+                    },
+                    "swing_mode": {
+                        "state": {
+                            "high": "Vysok\u00fd",
+                            "highest": "Najvy\u0161\u0161\u00ed",
+                            "low": "N\u00edzky",
+                            "lowest": "Najni\u017e\u0161\u00ed",
+                            "middle_high": "Stredne vysok\u00fd",
+                            "middle_low": "Stredne n\u00edzky",
+                            "off": "Vypnut\u00fd",
+                            "swing": "V\u00fdkyv"
+                        }
+                    }
+                }
+            }
+        },
+        "event": {
+            "received_command": {
+                "name": "Prijat\u00fd pr\u00edkaz",
+                "state_attributes": {
+                    "event_type": {
+                        "state": {
+                            "app": "App",
+                            "aspect": "Aspekt",
+                            "audio_description": "Audio popis",
+                            "auto_config": "Automatick\u00e1 konfigur\u00e1cia",
+                            "av_mode": "AV re\u017eim",
+                            "back": "Sp\u00e4\u0165",
+                            "blue": "Modr\u00e1",
+                            "channel_down": "Kan\u00e1l nadol",
+                            "channel_list": "Zoznam kan\u00e1lov",
+                            "channel_up": "Kan\u00e1l nahor",
+                            "dash": "Poml\u010dka",
+                            "down": "Dole",
+                            "exit": "Ukon\u010di\u0165",
+                            "ez_adjust": "EZ nastavenie",
+                            "fast_forward": "R\u00fdchly posun vpred",
+                            "favorite": "Ob\u013e\u00faben\u00e9",
+                            "flashback": "Spomienka",
+                            "green": "Zelen\u00e1",
+                            "guide": "Sprievodca",
+                            "hdmi_1": "HDMI 1",
+                            "hdmi_2": "HDMI 2",
+                            "hdmi_3": "HDMI 3",
+                            "hdmi_4": "HDMI 4",
+                            "home": "Domov",
+                            "in_start": "Na za\u010diatku",
+                            "info": "Info",
+                            "input": "Vstup",
+                            "left": "V\u013eavo",
+                            "list": "Zoznam",
+                            "live_menu": "\u017div\u00e9 menu",
+                            "menu": "Menu",
+                            "mute": "Stlmi\u0165",
+                            "my_apps": "Moje aplik\u00e1cie",
+                            "num_0": "\u010c\u00edslo 0",
+                            "num_1": "\u010c\u00edslo 1",
+                            "num_2": "\u010c\u00edslo 2",
+                            "num_3": "\u010c\u00edslo 3",
+                            "num_4": "\u010c\u00edslo 4",
+                            "num_5": "\u010c\u00edslo 5",
+                            "num_6": "\u010c\u00edslo 6",
+                            "num_7": "\u010c\u00edslo 7",
+                            "num_8": "\u010c\u00edslo 8",
+                            "num_9": "\u010c\u00edslo 9",
+                            "ok": "OK",
+                            "pause": "Pozastavi\u0165",
+                            "picture_mode": "Re\u017eim obrazu",
+                            "pip": "Obraz v obraze (PiP)",
+                            "play": "Prehra\u0165",
+                            "power": "Nap\u00e1janie",
+                            "power_off": "Vypn\u00fa\u0165",
+                            "power_on": "Zapn\u00fa\u0165",
+                            "program_guide": "Programov\u00fd sprievodca",
+                            "recent": "Ned\u00e1vne",
+                            "record": "Z\u00e1znam",
+                            "red": "\u010cerven\u00e1",
+                            "rewind": "Preto\u010di\u0165 sp\u00e4\u0165",
+                            "right": "Vpravo",
+                            "sap": "SAP",
+                            "settings": "Nastavenia",
+                            "simplink": "SIMPLINK",
+                            "sleep": "Sp\u00e1nok",
+                            "sound_mode": "Re\u017eim zvuku",
+                            "stop": "Zastavi\u0165",
+                            "subtitle": "Podtitul",
+                            "text": "Text",
+                            "text_option": "Mo\u017enos\u0165 teletextu",
+                            "three_d": "3D",
+                            "tv": "TV",
+                            "tv_pc": "TV/PC",
+                            "unknown": "Nezn\u00e1me",
+                            "up": "Hore",
+                            "user_guide": "Pou\u017e\u00edvate\u013esk\u00e1 pr\u00edru\u010dka",
+                            "volume_down": "Zn\u00ed\u017ei\u0165 hlasitos\u0165",
+                            "volume_up": "Zv\u00fd\u0161i\u0165 hlasitos\u0165",
+                            "yellow": "\u017dlt\u00e1"
+                        }
+                    }
+                }
+            }
+        },
+        "select": {
+            "energy_limit": {
+                "name": "Energetick\u00fd limit",
+                "state": {
+                    "40": "40%",
+                    "60": "60%",
+                    "80": "80%",
+                    "off": "Neakt\u00edvny"
+                }
+            }
+        },
+        "switch": {
+            "auto_clean": {
+                "name": "Automatick\u00e9 \u010distenie"
+            },
+            "ion_generator": {
+                "name": "Gener\u00e1tor i\u00f3nov"
+            }
+        }
+    },
+    "selector": {
+        "hvac_modes": {
+            "options": {
+                "cool": "Chladenie",
+                "dry": "Su\u0161enie",
+                "fan_only": "Iba ventil\u00e1tor",
+                "heat": "K\u00farenie"
+            }
+        }
+    }
+}

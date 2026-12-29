@@ -1,0 +1,441 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "\u0160is LG \u012frenginys jau sukonfig\u016bruotas su \u0161iuo infraraudon\u0173j\u0173 spinduli\u0173 objektu."
+        },
+        "error": {
+            "no_hvac_modes": "Pasirinkite bent vien\u0105 palaikom\u0105 re\u017eim\u0105."
+        },
+        "step": {
+            "ac": {
+                "data": {
+                    "hvac_modes": "Palaikomi re\u017eimai"
+                },
+                "data_description": {
+                    "hvac_modes": "Pasirinkite oro kondicionieriaus palaikomus veikimo re\u017eimus. \u0160ildymas galimas ne visuose modeliuose.",
+                    "infrared_receiver_entity_id": "Pasirinktinai \u2013 leid\u017eia integracijai atnaujinti b\u016bsen\u0105, kai naudojamas fizinis nuotolinio valdymo pultas."
+                },
+                "description": "Pasirinkite infraraudon\u0173j\u0173 spinduli\u0173 skleidikl\u012f ir re\u017eimus, kuriuos palaiko j\u016bs\u0173 LG oro kondicionierius.",
+                "title": "LG oro kondicionieriaus nustatymas"
+            },
+            "home_theater": {
+                "description": "Pasirinkite infraraudon\u0173j\u0173 spinduli\u0173 skleidikl\u012f, kur\u012f naudosite su savo LG nam\u0173 kino sistema.",
+                "title": "LG nam\u0173 kino teatro nustatymas"
+            },
+            "reconfigure": {
+                "data": {
+                    "hvac_modes": "Palaikomi re\u017eimai"
+                },
+                "data_description": {
+                    "hvac_modes": "Pasirinkite oro kondicionieriaus palaikomus veikimo re\u017eimus. \u0160ildymas galimas ne visuose modeliuose."
+                },
+                "description": "Pakeiskite savo LG \u012frenginio naudojamus infraraudon\u0173j\u0173 spinduli\u0173 objektus. Oro kondicionieriaus palaikomus re\u017eimus taip pat galite pakeisti.",
+                "title": "I\u0161 naujo konfig\u016bruoti LG \u012frengin\u012f"
+            },
+            "tv": {
+                "description": "Pasirinkite bent vien\u0105 infraraudon\u0173j\u0173 spinduli\u0173 si\u0173stuv\u0105 arba imtuv\u0105, kur\u012f naudosite su savo LG televizoriumi.",
+                "title": "LG televizoriaus nustatymas"
+            },
+            "user": {
+                "description": "Pasirinkite LG \u012frenginio, kur\u012f norite nustatyti, tip\u0105.",
+                "menu_options": {
+                    "ac": "Oro kondicionierius",
+                    "home_theater": "Nam\u0173 kino teatras",
+                    "tv": "TV"
+                },
+                "title": "Nustatykite LG IR nuotolinio valdymo pult\u0105"
+            }
+        }
+    },
+    "entity": {
+        "button": {
+            "ai_convertible": {
+                "name": "AI re\u017eimas"
+            },
+            "app": {
+                "name": "Program\u0117l\u0117"
+            },
+            "asterisk": {
+                "name": "\u017dvaig\u017edut\u0117"
+            },
+            "audio": {
+                "name": "Perjungti pyptel\u0117jim\u0105"
+            },
+            "audio_description": {
+                "name": "Garsinis apra\u0161ymas"
+            },
+            "audio_track": {
+                "name": "Garso takelis"
+            },
+            "auto_config": {
+                "name": "Automatin\u0117 konfig\u016bracija"
+            },
+            "av_mode": {
+                "name": "AV re\u017eimas"
+            },
+            "back": {
+                "name": "Atgal"
+            },
+            "blue": {
+                "name": "M\u0117lyna"
+            },
+            "channel_list": {
+                "name": "Kanal\u0173 s\u0105ra\u0161as"
+            },
+            "clear": {
+                "name": "I\u0161valyti"
+            },
+            "dash": {
+                "name": "Br\u016bk\u0161nys"
+            },
+            "diagnose": {
+                "name": "Diagnoz\u0117"
+            },
+            "disc_menu": {
+                "name": "Disko meniu"
+            },
+            "down": {
+                "name": "\u017demyn"
+            },
+            "eco": {
+                "name": "Eco re\u017eimas"
+            },
+            "exit": {
+                "name": "I\u0161eiti"
+            },
+            "fast_forward": {
+                "name": "Greitai \u012f priek\u012f"
+            },
+            "favorite": {
+                "name": "M\u0117gstamiausias"
+            },
+            "flashback": {
+                "name": "Prisiminimai"
+            },
+            "green": {
+                "name": "\u017dalia"
+            },
+            "guide": {
+                "name": "Gidas"
+            },
+            "hdmi_1": {
+                "name": "HDMI 1"
+            },
+            "hdmi_2": {
+                "name": "HDMI 2"
+            },
+            "hdmi_3": {
+                "name": "HDMI 3"
+            },
+            "hdmi_4": {
+                "name": "HDMI 4"
+            },
+            "home": {
+                "name": "Pagrindinis"
+            },
+            "info": {
+                "name": "Informacija"
+            },
+            "input": {
+                "name": "\u012evestis"
+            },
+            "jet": {
+                "name": "Jet re\u017eimas"
+            },
+            "left": {
+                "name": "Kair\u0117"
+            },
+            "light": {
+                "name": "Perjungti \u0161vies\u0105"
+            },
+            "live_menu": {
+                "name": "Tiesioginis meniu"
+            },
+            "menu": {
+                "name": "Meniu"
+            },
+            "my_apps": {
+                "name": "Mano program\u0117l\u0117s"
+            },
+            "num_0": {
+                "name": "Numeris 0"
+            },
+            "num_1": {
+                "name": "Numeris 1"
+            },
+            "num_2": {
+                "name": "Numeris 2"
+            },
+            "num_3": {
+                "name": "Numeris 3"
+            },
+            "num_4": {
+                "name": "Numeris 4"
+            },
+            "num_5": {
+                "name": "Numeris 5"
+            },
+            "num_6": {
+                "name": "Numeris 6"
+            },
+            "num_7": {
+                "name": "Numeris 7"
+            },
+            "num_8": {
+                "name": "Numeris 8"
+            },
+            "num_9": {
+                "name": "Numeris 9"
+            },
+            "ok": {
+                "name": "GERAI"
+            },
+            "open_close": {
+                "name": "Atidaryti/u\u017edaryti"
+            },
+            "optical_tv_sound": {
+                "name": "Optinis / televizoriaus garsas"
+            },
+            "picture_mode": {
+                "name": "Vaizdo re\u017eimas"
+            },
+            "pip": {
+                "name": "Vaizdas vaizde"
+            },
+            "power": {
+                "name": "Maitinimas"
+            },
+            "power_off": {
+                "name": "I\u0161jungti maitinim\u0105"
+            },
+            "power_on": {
+                "name": "\u012ejungtas maitinimas"
+            },
+            "program_guide": {
+                "name": "Program\u0173 vadovas"
+            },
+            "recent": {
+                "name": "Naujausi"
+            },
+            "record": {
+                "name": "\u012era\u0161as"
+            },
+            "red": {
+                "name": "Raudona"
+            },
+            "repeat": {
+                "name": "Pakartokite"
+            },
+            "rewind": {
+                "name": "Atsukti atgal"
+            },
+            "right": {
+                "name": "De\u0161in\u0117"
+            },
+            "simplink": {
+                "name": "SIMPLINK"
+            },
+            "sleep": {
+                "name": "Miegas"
+            },
+            "sound_effect": {
+                "name": "Garso efektas"
+            },
+            "sound_mode": {
+                "name": "Garso re\u017eimas"
+            },
+            "speaker_level": {
+                "name": "Garsiakalbio lygis"
+            },
+            "subtitle": {
+                "name": "Paantra\u0161t\u0117"
+            },
+            "swing_v_toggle": {
+                "name": "Perjungti vertikal\u0173 svyravim\u0105"
+            },
+            "text_option": {
+                "name": "Teleteksto parinktis"
+            },
+            "three_d": {
+                "name": "3D"
+            },
+            "title_popup": {
+                "name": "Pavadinimas / i\u0161\u0161okantis langas"
+            },
+            "tv": {
+                "name": "Televizorius"
+            },
+            "tv_pc": {
+                "name": "Televizorius / kompiuteris"
+            },
+            "up": {
+                "name": "Auk\u0161tyn"
+            },
+            "user_guide": {
+                "name": "Vartotojo vadovas"
+            },
+            "viraat": {
+                "name": "Viraat re\u017eimas"
+            },
+            "wifi": {
+                "name": "Prad\u0117ti Wi-Fi susiejim\u0105"
+            },
+            "yellow": {
+                "name": "Geltona"
+            }
+        },
+        "climate": {
+            "lg_ac": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "medium_high": "Vidutini\u0161kai auk\u0161tas",
+                            "medium_low": "Vidutini\u0161kai \u017eemas",
+                            "quiet": "Tylus"
+                        }
+                    },
+                    "swing_horizontal_mode": {
+                        "state": {
+                            "left": "Kair\u0117",
+                            "left_half": "Kair\u0117 pus\u0117",
+                            "middle": "Vidurys",
+                            "middle_left": "Vidurinis kair\u0117je",
+                            "middle_right": "Vidurinis de\u0161in\u0117je",
+                            "off": "I\u0161jungta",
+                            "right": "De\u0161in\u0117",
+                            "right_half": "De\u0161in\u0117 pus\u0117",
+                            "swing": "S\u016bpyn\u0117s"
+                        }
+                    },
+                    "swing_mode": {
+                        "state": {
+                            "high": "Auk\u0161tas",
+                            "highest": "Auk\u0161\u010diausias",
+                            "low": "\u017demas",
+                            "lowest": "\u017demiausias",
+                            "middle_high": "Vidutinio auk\u0161to",
+                            "middle_low": "Vidutinis \u017eemas",
+                            "off": "I\u0161jungta",
+                            "swing": "S\u016bpyn\u0117s"
+                        }
+                    }
+                }
+            }
+        },
+        "event": {
+            "received_command": {
+                "name": "Gauta komanda",
+                "state_attributes": {
+                    "event_type": {
+                        "state": {
+                            "app": "Program\u0117l\u0117",
+                            "aspect": "Aspektas",
+                            "audio_description": "Garsinis apra\u0161ymas",
+                            "auto_config": "Automatin\u0117 konfig\u016bracija",
+                            "av_mode": "AV re\u017eimas",
+                            "back": "Atgal",
+                            "blue": "M\u0117lyna",
+                            "channel_down": "Kanalas \u017eemyn",
+                            "channel_list": "Kanal\u0173 s\u0105ra\u0161as",
+                            "channel_up": "Kanalas auk\u0161tyn",
+                            "dash": "Br\u016bk\u0161nys",
+                            "down": "\u017demyn",
+                            "exit": "I\u0161eiti",
+                            "ez_adjust": "EZ reguliavimas",
+                            "fast_forward": "Greitai pirmyn",
+                            "favorite": "M\u0117gstamiausias",
+                            "flashback": "Prisiminimai",
+                            "green": "\u017dalia",
+                            "guide": "Gidas",
+                            "hdmi_1": "HDMI 1",
+                            "hdmi_2": "HDMI 2",
+                            "hdmi_3": "HDMI 3",
+                            "hdmi_4": "HDMI 4",
+                            "home": "Pagrindinis",
+                            "in_start": "Prad\u017eioje",
+                            "info": "Informacija",
+                            "input": "\u012evestis",
+                            "left": "Kair\u0117",
+                            "list": "S\u0105ra\u0161as",
+                            "live_menu": "Tiesioginis meniu",
+                            "menu": "Meniu",
+                            "mute": "Nutildyti",
+                            "my_apps": "Mano program\u0117l\u0117s",
+                            "num_0": "Numeris 0",
+                            "num_1": "Numeris 1",
+                            "num_2": "Numeris 2",
+                            "num_3": "Numeris 3",
+                            "num_4": "Numeris 4",
+                            "num_5": "Numeris 5",
+                            "num_6": "Numeris 6",
+                            "num_7": "Numeris 7",
+                            "num_8": "Numeris 8",
+                            "num_9": "Numeris 9",
+                            "ok": "GERAI",
+                            "pause": "Pauz\u0117",
+                            "picture_mode": "Vaizdo re\u017eimas",
+                            "pip": "Vaizdas vaizde",
+                            "play": "\u017daisti",
+                            "power": "Maitinimas",
+                            "power_off": "I\u0161jungti maitinim\u0105",
+                            "power_on": "\u012ejungtas maitinimas",
+                            "program_guide": "Program\u0173 vadovas",
+                            "recent": "Naujausi",
+                            "record": "\u012era\u0161as",
+                            "red": "Raudona",
+                            "rewind": "Atsukti atgal",
+                            "right": "De\u0161in\u0117",
+                            "sap": "SAP",
+                            "settings": "Nustatymai",
+                            "simplink": "SIMPLINK",
+                            "sleep": "Miegas",
+                            "sound_mode": "Garso re\u017eimas",
+                            "stop": "Sustabdyti",
+                            "subtitle": "Paantra\u0161t\u0117",
+                            "text": "Tekstas",
+                            "text_option": "Teleteksto parinktis",
+                            "three_d": "3D",
+                            "tv": "Televizorius",
+                            "tv_pc": "Televizorius / kompiuteris",
+                            "unknown": "Ne\u017einoma",
+                            "up": "Auk\u0161tyn",
+                            "user_guide": "Vartotojo vadovas",
+                            "volume_down": "Garsumo ma\u017einimas",
+                            "volume_up": "Garsumo didinimas",
+                            "yellow": "Geltona"
+                        }
+                    }
+                }
+            }
+        },
+        "select": {
+            "energy_limit": {
+                "name": "Energijos riba",
+                "state": {
+                    "40": "40%",
+                    "60": "60%",
+                    "80": "80%",
+                    "off": "I\u0161jungta"
+                }
+            }
+        },
+        "switch": {
+            "auto_clean": {
+                "name": "Automatinis valymas"
+            },
+            "ion_generator": {
+                "name": "Jon\u0173 generatorius"
+            }
+        }
+    },
+    "selector": {
+        "hvac_modes": {
+            "options": {
+                "cool": "\u0160altas",
+                "dry": "Sausas",
+                "fan_only": "Tik ventiliatorius",
+                "heat": "\u0160iluma"
+            }
+        }
+    }
+}

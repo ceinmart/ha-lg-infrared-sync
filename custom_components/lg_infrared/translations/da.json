@@ -1,0 +1,48 @@
+{
+    "config": {
+        "step": {
+            "home_theater": {
+                "description": "V\u00e6lg en infrar\u00f8d sender til brug med din LG hjemmebiograf."
+            },
+            "user": {
+                "menu_options": {
+                    "home_theater": "Hjemmebiograf"
+                }
+            }
+        }
+    },
+    "entity": {
+        "button": {
+            "blue": {
+                "name": "Bl\u00e5"
+            },
+            "green": {
+                "name": "Gr\u00f8n"
+            },
+            "record": {
+                "name": "Optag"
+            },
+            "red": {
+                "name": "R\u00f8d"
+            },
+            "repeat": {
+                "name": "Gentag"
+            },
+            "sound_effect": {
+                "name": "Lydeffekt"
+            },
+            "speaker_level": {
+                "name": "Lydstyrke"
+            },
+            "subtitle": {
+                "name": "Undertitel"
+            },
+            "title_popup": {
+                "name": "Titel/popup"
+            },
+            "yellow": {
+                "name": "Gul"
+            }
+        }
+    }
+}

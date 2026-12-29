@@ -1,0 +1,465 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Denna LG-enhet har redan konfigurerats med denna infrar\u00f6da entitet.",
+            "no_infrared_emitters": "Inga entiteter f\u00f6r infrar\u00f6da s\u00e4ndare hittades. Konfigurera f\u00f6rst en infrar\u00f6d enhet.",
+            "no_infrared_entities": "Inga infrar\u00f6da entiteter hittades. Konfigurera f\u00f6rst en infrar\u00f6d enhet."
+        },
+        "error": {
+            "missing_infrared_entity": "V\u00e4lj en infrar\u00f6d s\u00e4ndare eller mottagare.",
+            "no_hvac_modes": "V\u00e4lj minst ett av de l\u00e4gen som st\u00f6ds."
+        },
+        "step": {
+            "ac": {
+                "data": {
+                    "hvac_modes": "L\u00e4gen som st\u00f6ds",
+                    "infrared_entity_id": "Infrar\u00f6d s\u00e4ndare",
+                    "infrared_receiver_entity_id": "Infrar\u00f6d mottagare"
+                },
+                "data_description": {
+                    "hvac_modes": "V\u00e4lj de driftl\u00e4gen som luftkonditioneringen st\u00f6der. V\u00e4rme \u00e4r inte tillg\u00e4ngligt p\u00e5 alla modeller.",
+                    "infrared_entity_id": "S\u00e4ndarentiteten som ska anv\u00e4ndas f\u00f6r att skicka infrar\u00f6da kommandon.",
+                    "infrared_receiver_entity_id": "Valfritt \u2014 till\u00e5ter integrationen att uppdatera tillst\u00e5nd n\u00e4r den fysiska fj\u00e4rrkontrollen anv\u00e4nds."
+                },
+                "description": "V\u00e4lj en infrar\u00f6d s\u00e4ndare och de l\u00e4gen som din LG AC st\u00f6der.",
+                "title": "St\u00e4ll in LG AC"
+            },
+            "home_theater": {
+                "data": {
+                    "infrared_entity_id": "Infrar\u00f6d s\u00e4ndare"
+                },
+                "data_description": {
+                    "infrared_entity_id": "Entiteten f\u00f6r den infrar\u00f6da s\u00e4ndaren som ska anv\u00e4ndas f\u00f6r att skicka kommandon."
+                },
+                "description": "V\u00e4lj en infrar\u00f6d s\u00e4ndare att anv\u00e4nda med din LG-hemmabio.",
+                "title": "Konfigurera LG-hemmabio"
+            },
+            "reconfigure": {
+                "data": {
+                    "hvac_modes": "L\u00e4gen som st\u00f6ds",
+                    "infrared_entity_id": "Infrar\u00f6d s\u00e4ndare",
+                    "infrared_receiver_entity_id": "Infrar\u00f6d mottagare"
+                },
+                "data_description": {
+                    "hvac_modes": "V\u00e4lj de driftl\u00e4gen som luftkonditioneringen st\u00f6der. V\u00e4rme \u00e4r inte tillg\u00e4ngligt p\u00e5 alla modeller.",
+                    "infrared_entity_id": "Entiteten f\u00f6r den infrar\u00f6da s\u00e4ndaren som ska anv\u00e4ndas f\u00f6r att skicka kommandon.",
+                    "infrared_receiver_entity_id": "Entiteten f\u00f6r den infrar\u00f6da mottagaren som ska anv\u00e4ndas f\u00f6r att ta emot signaler."
+                },
+                "description": "\u00c4ndra de infrar\u00f6da entiteter som LG-enheten anv\u00e4nder. F\u00f6r en luftkonditionering kan du \u00e4ven \u00e4ndra vilka driftl\u00e4gen den st\u00f6der.",
+                "title": "Konfigurera om LG-enheten"
+            },
+            "tv": {
+                "data": {
+                    "infrared_entity_id": "Infrar\u00f6d s\u00e4ndare",
+                    "infrared_receiver_entity_id": "Infrar\u00f6d mottagare"
+                },
+                "data_description": {
+                    "infrared_entity_id": "S\u00e4ndarentiteten som ska anv\u00e4ndas f\u00f6r att skicka infrar\u00f6da kommandon.",
+                    "infrared_receiver_entity_id": "Entiteten f\u00f6r den infrar\u00f6da mottagaren som ska anv\u00e4ndas f\u00f6r att ta emot signaler."
+                },
+                "description": "V\u00e4lj minst en infrar\u00f6d s\u00e4ndare eller mottagare att anv\u00e4nda med din LG TV.",
+                "title": "St\u00e4ll in LG TV"
+            },
+            "user": {
+                "description": "V\u00e4lj vilken typ av LG-enhet som ska konfigureras.",
+                "menu_options": {
+                    "ac": "Luftkonditionering",
+                    "home_theater": "Hemmabio",
+                    "tv": "TV"
+                },
+                "title": "Konfigurera LG IR-fj\u00e4rrkontroll"
+            }
+        }
+    },
+    "entity": {
+        "button": {
+            "ai_convertible": {
+                "name": "AI-l\u00e4ge"
+            },
+            "app": {
+                "name": "App"
+            },
+            "asterisk": {
+                "name": "Asterisk"
+            },
+            "audio": {
+                "name": "V\u00e4xla pipljud"
+            },
+            "audio_description": {
+                "name": "Syntolkning"
+            },
+            "audio_track": {
+                "name": "Ljudsp\u00e5r"
+            },
+            "auto_config": {
+                "name": "Automatisk konfiguration"
+            },
+            "av_mode": {
+                "name": "AV-l\u00e4ge"
+            },
+            "back": {
+                "name": "Tillbaka"
+            },
+            "blue": {
+                "name": "Bl\u00e5"
+            },
+            "channel_list": {
+                "name": "Kanallista"
+            },
+            "clear": {
+                "name": "Rensa"
+            },
+            "dash": {
+                "name": "Bindestreck"
+            },
+            "diagnose": {
+                "name": "Diagnostisera"
+            },
+            "disc_menu": {
+                "name": "Skivmeny"
+            },
+            "down": {
+                "name": "Ner"
+            },
+            "eco": {
+                "name": "Eko-l\u00e4ge"
+            },
+            "exit": {
+                "name": "Avsluta"
+            },
+            "fast_forward": {
+                "name": "Spola fram\u00e5t"
+            },
+            "favorite": {
+                "name": "Favorit"
+            },
+            "flashback": {
+                "name": "Tillbakablick"
+            },
+            "green": {
+                "name": "Gr\u00f6n"
+            },
+            "guide": {
+                "name": "Guide"
+            },
+            "hdmi_1": {
+                "name": "HDMI 1"
+            },
+            "hdmi_2": {
+                "name": "HDMI 2"
+            },
+            "hdmi_3": {
+                "name": "HDMI 3"
+            },
+            "hdmi_4": {
+                "name": "HDMI 4"
+            },
+            "home": {
+                "name": "Hem"
+            },
+            "info": {
+                "name": "Info"
+            },
+            "input": {
+                "name": "K\u00e4lla"
+            },
+            "jet": {
+                "name": "Jet-l\u00e4ge"
+            },
+            "left": {
+                "name": "V\u00e4nster"
+            },
+            "light": {
+                "name": "V\u00e4xla ljus"
+            },
+            "live_menu": {
+                "name": "Live-meny"
+            },
+            "menu": {
+                "name": "Meny"
+            },
+            "my_apps": {
+                "name": "Mina appar"
+            },
+            "num_0": {
+                "name": "Sifferknapp 0"
+            },
+            "num_1": {
+                "name": "Sifferknapp 1"
+            },
+            "num_2": {
+                "name": "Sifferknapp 2"
+            },
+            "num_3": {
+                "name": "Sifferknapp 3"
+            },
+            "num_4": {
+                "name": "Sifferknapp 4"
+            },
+            "num_5": {
+                "name": "Sifferknapp 5"
+            },
+            "num_6": {
+                "name": "Sifferknapp 6"
+            },
+            "num_7": {
+                "name": "Sifferknapp 7"
+            },
+            "num_8": {
+                "name": "Sifferknapp 8"
+            },
+            "num_9": {
+                "name": "Sifferknapp 9"
+            },
+            "ok": {
+                "name": "OK"
+            },
+            "open_close": {
+                "name": "\u00d6ppna/st\u00e4ng"
+            },
+            "optical_tv_sound": {
+                "name": "Optiskt/TV-ljud"
+            },
+            "picture_mode": {
+                "name": "Bildl\u00e4ge"
+            },
+            "pip": {
+                "name": "Bild-i-bild"
+            },
+            "power": {
+                "name": "P\u00e5/Av"
+            },
+            "power_off": {
+                "name": "St\u00e4ng av"
+            },
+            "power_on": {
+                "name": "Sl\u00e5 p\u00e5"
+            },
+            "program_guide": {
+                "name": "Programguide"
+            },
+            "recent": {
+                "name": "Senaste"
+            },
+            "record": {
+                "name": "Spela in"
+            },
+            "red": {
+                "name": "R\u00f6d"
+            },
+            "repeat": {
+                "name": "Upprepa"
+            },
+            "rewind": {
+                "name": "Spola tillbaka"
+            },
+            "right": {
+                "name": "H\u00f6ger"
+            },
+            "simplink": {
+                "name": "SIMPLINK"
+            },
+            "sleep": {
+                "name": "Vilol\u00e4ge"
+            },
+            "sound_effect": {
+                "name": "Ljudeffekt"
+            },
+            "sound_mode": {
+                "name": "Ljudl\u00e4ge"
+            },
+            "speaker_level": {
+                "name": "H\u00f6gtalarniv\u00e5"
+            },
+            "subtitle": {
+                "name": "Undertext"
+            },
+            "swing_v_toggle": {
+                "name": "V\u00e4xla vertikal sv\u00e4ngning"
+            },
+            "text_option": {
+                "name": "Text-TV-alternativ"
+            },
+            "three_d": {
+                "name": "3D"
+            },
+            "title_popup": {
+                "name": "Titel/popup"
+            },
+            "tv": {
+                "name": "TV"
+            },
+            "tv_pc": {
+                "name": "TV/dator"
+            },
+            "up": {
+                "name": "Upp"
+            },
+            "user_guide": {
+                "name": "Anv\u00e4ndarhandbok"
+            },
+            "viraat": {
+                "name": "Viraat-l\u00e4ge"
+            },
+            "wifi": {
+                "name": "Starta Wi-Fi-parkoppling"
+            },
+            "yellow": {
+                "name": "Gul"
+            }
+        },
+        "climate": {
+            "lg_ac": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "medium_high": "Medelh\u00f6g",
+                            "medium_low": "Medell\u00e5g",
+                            "quiet": "Tyst"
+                        }
+                    },
+                    "swing_horizontal_mode": {
+                        "state": {
+                            "left": "V\u00e4nster",
+                            "left_half": "V\u00e4nster halva",
+                            "middle": "Mitten",
+                            "middle_left": "Mitten till v\u00e4nster",
+                            "middle_right": "Mitten till h\u00f6ger",
+                            "off": "Av",
+                            "right": "H\u00f6ger",
+                            "right_half": "H\u00f6ger halva",
+                            "swing": "Sv\u00e4ngning"
+                        }
+                    },
+                    "swing_mode": {
+                        "state": {
+                            "high": "H\u00f6g",
+                            "highest": "H\u00f6gsta",
+                            "low": "L\u00e5g",
+                            "lowest": "L\u00e4gsta",
+                            "middle_high": "Medelh\u00f6g",
+                            "middle_low": "Medell\u00e5g",
+                            "off": "Av",
+                            "swing": "Sv\u00e4ngning"
+                        }
+                    }
+                }
+            }
+        },
+        "event": {
+            "received_command": {
+                "name": "Mottaget kommando",
+                "state_attributes": {
+                    "event_type": {
+                        "state": {
+                            "app": "App",
+                            "aspect": "Bildformat",
+                            "audio_description": "Syntolkning",
+                            "auto_config": "Automatisk konfiguration",
+                            "av_mode": "AV-l\u00e4ge",
+                            "back": "Tillbaka",
+                            "blue": "Bl\u00e5",
+                            "channel_down": "Kanal ned",
+                            "channel_list": "Kanallista",
+                            "channel_up": "Kanal upp",
+                            "dash": "Bindestreck",
+                            "down": "Ner",
+                            "exit": "Avsluta",
+                            "ez_adjust": "EZ-justering",
+                            "fast_forward": "Spola fram\u00e5t",
+                            "favorite": "Favorit",
+                            "flashback": "Tillbakablick",
+                            "green": "Gr\u00f6n",
+                            "guide": "Guide",
+                            "hdmi_1": "HDMI 1",
+                            "hdmi_2": "HDMI 2",
+                            "hdmi_3": "HDMI 3",
+                            "hdmi_4": "HDMI 4",
+                            "home": "Hem",
+                            "in_start": "InStart",
+                            "info": "Info",
+                            "input": "K\u00e4lla",
+                            "left": "V\u00e4nster",
+                            "list": "Lista",
+                            "live_menu": "Live-meny",
+                            "menu": "Meny",
+                            "mute": "Ljud av",
+                            "my_apps": "Mina appar",
+                            "num_0": "Sifferknapp 0",
+                            "num_1": "Sifferknapp 1",
+                            "num_2": "Sifferknapp 2",
+                            "num_3": "Sifferknapp 3",
+                            "num_4": "Sifferknapp 4",
+                            "num_5": "Sifferknapp 5",
+                            "num_6": "Sifferknapp 6",
+                            "num_7": "Sifferknapp 7",
+                            "num_8": "Sifferknapp 8",
+                            "num_9": "Sifferknapp 9",
+                            "ok": "OK",
+                            "pause": "Paus",
+                            "picture_mode": "Bildl\u00e4ge",
+                            "pip": "Bild-i-bild",
+                            "play": "Spela",
+                            "power": "P\u00e5/Av",
+                            "power_off": "St\u00e4ng av",
+                            "power_on": "Sl\u00e5 p\u00e5",
+                            "program_guide": "Programguide",
+                            "recent": "Senaste",
+                            "record": "Spela in",
+                            "red": "R\u00f6d",
+                            "rewind": "Spola tillbaka",
+                            "right": "H\u00f6ger",
+                            "sap": "SAP",
+                            "settings": "Inst\u00e4llningar",
+                            "simplink": "SIMPLINK",
+                            "sleep": "Vilol\u00e4ge",
+                            "sound_mode": "Ljudl\u00e4ge",
+                            "stop": "Stopp",
+                            "subtitle": "Undertext",
+                            "text": "Text",
+                            "text_option": "Text-TV-alternativ",
+                            "three_d": "3D",
+                            "tv": "TV",
+                            "tv_pc": "TV/dator",
+                            "unknown": "Ok\u00e4nd",
+                            "up": "Upp",
+                            "user_guide": "Anv\u00e4ndarhandbok",
+                            "volume_down": "S\u00e4nk volymen",
+                            "volume_up": "H\u00f6j volymen",
+                            "yellow": "Gul"
+                        }
+                    }
+                }
+            }
+        },
+        "select": {
+            "energy_limit": {
+                "name": "Energigr\u00e4ns",
+                "state": {
+                    "40": "40 %",
+                    "60": "60 %",
+                    "80": "80 %",
+                    "off": "Av"
+                }
+            }
+        },
+        "switch": {
+            "auto_clean": {
+                "name": "Automatisk reng\u00f6ring"
+            },
+            "ion_generator": {
+                "name": "Jongenerator"
+            }
+        }
+    },
+    "selector": {
+        "hvac_modes": {
+            "options": {
+                "cool": "Kyla",
+                "dry": "Avfuktning",
+                "fan_only": "Endast fl\u00e4kt",
+                "heat": "V\u00e4rme"
+            }
+        }
+    }
+}

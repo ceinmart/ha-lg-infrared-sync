@@ -1,0 +1,381 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Dit LG-apparaat is al geconfigureerd met deze infraroodentiteit.",
+            "no_infrared_emitters": "Geen infraroodzender-entiteiten gevonden. Stel eerst een infraroodapparaat in.",
+            "no_infrared_entities": "Geen infraroodentiteiten gevonden. Stel eerst een infraroodapparaat in."
+        },
+        "error": {
+            "missing_infrared_entity": "Selecteer een infraroodzender of -ontvanger.",
+            "no_hvac_modes": "Selecteer minstens \u00e9\u00e9n ondersteunde modus."
+        },
+        "step": {
+            "ac": {
+                "data": {
+                    "hvac_modes": "Ondersteunde modi",
+                    "infrared_entity_id": "Infraroodzender",
+                    "infrared_receiver_entity_id": "Infraroodontvanger"
+                },
+                "data_description": {
+                    "hvac_modes": "Selecteer de modi die je airco ondersteunt. Verwarmen is niet op alle modellen beschikbaar.",
+                    "infrared_entity_id": "De infraroodzender-entiteit waarmee commando's worden verstuurd.",
+                    "infrared_receiver_entity_id": "Optioneel: hiermee kan de integratie de status bijwerken als de fysieke afstandsbediening wordt gebruikt."
+                },
+                "description": "Selecteer een infraroodzender en de modi die je LG-airco ondersteunt.",
+                "title": "LG-airco instellen"
+            },
+            "home_theater": {
+                "data": {
+                    "infrared_entity_id": "Infraroodzender"
+                },
+                "data_description": {
+                    "infrared_entity_id": "De infraroodzender-entiteit waarmee commando's worden verstuurd."
+                },
+                "description": "Selecteer een infraroodzender voor je LG Home Theater.",
+                "title": "LG Home Theater instellen"
+            },
+            "reconfigure": {
+                "data": {
+                    "hvac_modes": "Ondersteunde modi",
+                    "infrared_entity_id": "Infraroodzender",
+                    "infrared_receiver_entity_id": "Infraroodontvanger"
+                },
+                "data_description": {
+                    "hvac_modes": "Selecteer de modi die je airco ondersteunt. Verwarmen is niet op alle modellen beschikbaar.",
+                    "infrared_entity_id": "De infraroodzender-entiteit waarmee commando's worden verstuurd.",
+                    "infrared_receiver_entity_id": "De infraroodontvanger-entiteit waarmee signalen worden ontvangen."
+                },
+                "description": "Wijzig de infraroodentiteiten die je LG-apparaat gebruikt. Bij een airco kun je ook de ondersteunde modi wijzigen.",
+                "title": "LG-apparaat herconfigureren"
+            },
+            "tv": {
+                "data": {
+                    "infrared_entity_id": "Infraroodzender",
+                    "infrared_receiver_entity_id": "Infraroodontvanger"
+                },
+                "data_description": {
+                    "infrared_entity_id": "De infraroodzender-entiteit waarmee commando's worden verstuurd.",
+                    "infrared_receiver_entity_id": "De infraroodontvanger-entiteit waarmee signalen worden ontvangen."
+                },
+                "description": "Selecteer minstens \u00e9\u00e9n infraroodzender of -ontvanger voor je LG-tv.",
+                "title": "LG-tv instellen"
+            },
+            "user": {
+                "description": "Selecteer het type LG-apparaat dat je wilt instellen.",
+                "menu_options": {
+                    "ac": "Airco",
+                    "home_theater": "Home theater",
+                    "tv": "TV"
+                },
+                "title": "LG IR Remote instellen"
+            }
+        }
+    },
+    "entity": {
+        "button": {
+            "ai_convertible": {
+                "name": "AI-modus"
+            },
+            "asterisk": {
+                "name": "Sterretje"
+            },
+            "audio": {
+                "name": "Pieptoon omschakelen"
+            },
+            "audio_track": {
+                "name": "Audiospoor"
+            },
+            "back": {
+                "name": "Terug"
+            },
+            "blue": {
+                "name": "Blauw"
+            },
+            "clear": {
+                "name": "Wissen"
+            },
+            "diagnose": {
+                "name": "Diagnose"
+            },
+            "disc_menu": {
+                "name": "Schijfmenu"
+            },
+            "down": {
+                "name": "Omlaag"
+            },
+            "eco": {
+                "name": "Eco-modus"
+            },
+            "exit": {
+                "name": "Afsluiten"
+            },
+            "fast_forward": {
+                "name": "Doorspoelen"
+            },
+            "green": {
+                "name": "Groen"
+            },
+            "guide": {
+                "name": "Gids"
+            },
+            "hdmi_1": {
+                "name": "HDMI 1"
+            },
+            "hdmi_2": {
+                "name": "HDMI 2"
+            },
+            "hdmi_3": {
+                "name": "HDMI 3"
+            },
+            "hdmi_4": {
+                "name": "HDMI 4"
+            },
+            "home": {
+                "name": "Home"
+            },
+            "info": {
+                "name": "Info"
+            },
+            "input": {
+                "name": "Ingang"
+            },
+            "jet": {
+                "name": "Jet-modus"
+            },
+            "left": {
+                "name": "Links"
+            },
+            "light": {
+                "name": "Lamp omschakelen"
+            },
+            "menu": {
+                "name": "Menu"
+            },
+            "num_0": {
+                "name": "Nummer 0"
+            },
+            "num_1": {
+                "name": "Nummer 1"
+            },
+            "num_2": {
+                "name": "Nummer 2"
+            },
+            "num_3": {
+                "name": "Nummer 3"
+            },
+            "num_4": {
+                "name": "Nummer 4"
+            },
+            "num_5": {
+                "name": "Nummer 5"
+            },
+            "num_6": {
+                "name": "Nummer 6"
+            },
+            "num_7": {
+                "name": "Nummer 7"
+            },
+            "num_8": {
+                "name": "Nummer 8"
+            },
+            "num_9": {
+                "name": "Nummer 9"
+            },
+            "ok": {
+                "name": "OK"
+            },
+            "open_close": {
+                "name": "Openen/sluiten"
+            },
+            "optical_tv_sound": {
+                "name": "Optisch/tv-geluid"
+            },
+            "power": {
+                "name": "Aan/uit"
+            },
+            "power_off": {
+                "name": "Uitschakelen"
+            },
+            "power_on": {
+                "name": "Inschakelen"
+            },
+            "record": {
+                "name": "Opnemen"
+            },
+            "red": {
+                "name": "Rood"
+            },
+            "repeat": {
+                "name": "Herhalen"
+            },
+            "rewind": {
+                "name": "Terugspoelen"
+            },
+            "right": {
+                "name": "Rechts"
+            },
+            "sleep": {
+                "name": "Slaap"
+            },
+            "sound_effect": {
+                "name": "Geluidseffect"
+            },
+            "speaker_level": {
+                "name": "Luidsprekerniveau"
+            },
+            "subtitle": {
+                "name": "Ondertiteling"
+            },
+            "swing_v_toggle": {
+                "name": "Verticaal zwenken omschakelen"
+            },
+            "title_popup": {
+                "name": "Titel/pop-up"
+            },
+            "up": {
+                "name": "Omhoog"
+            },
+            "viraat": {
+                "name": "Viraat-modus"
+            },
+            "wifi": {
+                "name": "Wi-Fi-koppeling starten"
+            },
+            "yellow": {
+                "name": "Geel"
+            }
+        },
+        "climate": {
+            "lg_ac": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "medium_high": "Medium hoog",
+                            "medium_low": "Medium laag",
+                            "quiet": "Stil"
+                        }
+                    },
+                    "swing_horizontal_mode": {
+                        "state": {
+                            "left": "Links",
+                            "left_half": "Linkerhelft",
+                            "middle": "Midden",
+                            "middle_left": "Midden links",
+                            "middle_right": "Midden rechts",
+                            "off": "Uit",
+                            "right": "Rechts",
+                            "right_half": "Rechterhelft",
+                            "swing": "Zwenken"
+                        }
+                    },
+                    "swing_mode": {
+                        "state": {
+                            "high": "Hoog",
+                            "highest": "Hoogste",
+                            "low": "Laag",
+                            "lowest": "Laagste",
+                            "middle_high": "Midden hoog",
+                            "middle_low": "Midden laag",
+                            "off": "Uit",
+                            "swing": "Zwenken"
+                        }
+                    }
+                }
+            }
+        },
+        "event": {
+            "received_command": {
+                "name": "Ontvangen commando",
+                "state_attributes": {
+                    "event_type": {
+                        "state": {
+                            "aspect": "Beeldverhouding",
+                            "back": "Terug",
+                            "blue": "Blauw",
+                            "channel_down": "Zender omlaag",
+                            "channel_up": "Zender omhoog",
+                            "down": "Omlaag",
+                            "exit": "Afsluiten",
+                            "ez_adjust": "EZ adjust",
+                            "fast_forward": "Doorspoelen",
+                            "green": "Groen",
+                            "guide": "Gids",
+                            "hdmi_1": "HDMI 1",
+                            "hdmi_2": "HDMI 2",
+                            "hdmi_3": "HDMI 3",
+                            "hdmi_4": "HDMI 4",
+                            "home": "Home",
+                            "in_start": "In start",
+                            "info": "Info",
+                            "input": "Ingang",
+                            "left": "Links",
+                            "list": "Lijst",
+                            "menu": "Menu",
+                            "mute": "Dempen",
+                            "num_0": "Nummer 0",
+                            "num_1": "Nummer 1",
+                            "num_2": "Nummer 2",
+                            "num_3": "Nummer 3",
+                            "num_4": "Nummer 4",
+                            "num_5": "Nummer 5",
+                            "num_6": "Nummer 6",
+                            "num_7": "Nummer 7",
+                            "num_8": "Nummer 8",
+                            "num_9": "Nummer 9",
+                            "ok": "OK",
+                            "pause": "Pauzeren",
+                            "play": "Afspelen",
+                            "power": "Aan/uit",
+                            "power_off": "Uitschakelen",
+                            "power_on": "Inschakelen",
+                            "record": "Opnemen",
+                            "red": "Rood",
+                            "rewind": "Terugspoelen",
+                            "right": "Rechts",
+                            "sap": "SAP",
+                            "settings": "Instellingen",
+                            "sleep": "Slaap",
+                            "stop": "Stoppen",
+                            "subtitle": "Ondertiteling",
+                            "text": "Teletekst",
+                            "unknown": "Onbekend",
+                            "up": "Omhoog",
+                            "volume_down": "Volume omlaag",
+                            "volume_up": "Volume omhoog",
+                            "yellow": "Geel"
+                        }
+                    }
+                }
+            }
+        },
+        "select": {
+            "energy_limit": {
+                "name": "Energielimiet",
+                "state": {
+                    "40": "40%",
+                    "60": "60%",
+                    "80": "80%",
+                    "off": "Uit"
+                }
+            }
+        },
+        "switch": {
+            "auto_clean": {
+                "name": "Automatisch reinigen"
+            },
+            "ion_generator": {
+                "name": "Ionisator"
+            }
+        }
+    },
+    "selector": {
+        "hvac_modes": {
+            "options": {
+                "cool": "Koelen",
+                "dry": "Drogen",
+                "fan_only": "Alleen ventilator",
+                "heat": "Verwarmen"
+            }
+        }
+    }
+}

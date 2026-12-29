@@ -1,0 +1,379 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Este dispositivo LG xa est\u00e1 configurado con esta entidade de infravermellos.",
+            "no_infrared_emitters": "Non se atopou ningunha entidade de emisor de infravermellos. Configura primeiro un dispositivo de infravermellos.",
+            "no_infrared_entities": "Non se atopou ningunha entidade de infravermellos. Configura primeiro un dispositivo de infravermellos."
+        },
+        "error": {
+            "missing_infrared_entity": "Selecciona un emisor ou receptor de infravermellos.",
+            "no_hvac_modes": "Selecciona polo menos un modo compatible."
+        },
+        "step": {
+            "ac": {
+                "data": {
+                    "hvac_modes": "Modos admitidos",
+                    "infrared_entity_id": "Emisor de infravermellos",
+                    "infrared_receiver_entity_id": "Receptor de infravermellos"
+                },
+                "data_description": {
+                    "hvac_modes": "Selecciona os modos de funcionamento que admite o teu aire acondicionado. O modo calor non est\u00e1 dispo\u00f1ible en todos os modelos.",
+                    "infrared_entity_id": "A entidade de emisor de infravermellos que se vai usar para enviar ordes.",
+                    "infrared_receiver_entity_id": "Opcional: permite que a integraci\u00f3n actualice o estado cando se usa o mando f\u00edsico."
+                },
+                "description": "Selecciona un emisor de infravermellos e os modos que admite o teu AC LG.",
+                "title": "Configurar o AC LG"
+            },
+            "home_theater": {
+                "data": {
+                    "infrared_entity_id": "Emisor de infravermellos"
+                },
+                "data_description": {
+                    "infrared_entity_id": "A entidade de emisor de infravermellos que se usar\u00e1 para enviar ordes."
+                },
+                "description": "Selecciona un emisor de infravermellos para usar co teu LG Home Theater.",
+                "title": "Configurar o LG Home Theater"
+            },
+            "reconfigure": {
+                "data": {
+                    "hvac_modes": "Modos admitidos",
+                    "infrared_entity_id": "Emisor de infravermellos",
+                    "infrared_receiver_entity_id": "Receptor de infravermellos"
+                },
+                "data_description": {
+                    "hvac_modes": "Selecciona os modos de funcionamento que admite o teu aire acondicionado. O modo calor non est\u00e1 dispo\u00f1ible en todos os modelos.",
+                    "infrared_entity_id": "A entidade de emisor de infravermellos que se vai usar para enviar ordes.",
+                    "infrared_receiver_entity_id": "A entidade de receptor de infravermellos que se vai usar para recibir sinais."
+                },
+                "description": "Cambia as entidades de infravermellos que usa o teu dispositivo LG. Para un aire acondicionado, tam\u00e9n podes cambiar os seus modos compatibles.",
+                "title": "Reconfigurar o dispositivo LG"
+            },
+            "tv": {
+                "data": {
+                    "infrared_entity_id": "Emisor de infravermellos",
+                    "infrared_receiver_entity_id": "Receptor de infravermellos"
+                },
+                "data_description": {
+                    "infrared_entity_id": "A entidade de emisor de infravermellos que se vai usar para enviar ordes.",
+                    "infrared_receiver_entity_id": "A entidade de receptor de infravermellos que se vai usar para recibir sinais."
+                },
+                "description": "Selecciona polo menos un emisor ou receptor de infravermellos para usar coa t\u00faa TV LG.",
+                "title": "Configurar a TV LG"
+            },
+            "user": {
+                "description": "Selecciona o tipo de dispositivo LG que configurar.",
+                "menu_options": {
+                    "ac": "Aire acondicionado",
+                    "home_theater": "Cine na casa",
+                    "tv": "TV"
+                },
+                "title": "Configurar o mando IR de LG"
+            }
+        }
+    },
+    "entity": {
+        "button": {
+            "ai_convertible": {
+                "name": "Modo IA"
+            },
+            "asterisk": {
+                "name": "Asterisco"
+            },
+            "audio": {
+                "name": "Activar/desactivar o pitido"
+            },
+            "audio_track": {
+                "name": "Pista de audio"
+            },
+            "back": {
+                "name": "Atr\u00e1s"
+            },
+            "blue": {
+                "name": "Azul"
+            },
+            "clear": {
+                "name": "Borrar"
+            },
+            "diagnose": {
+                "name": "Diagnosticar"
+            },
+            "disc_menu": {
+                "name": "Men\u00fa do disco"
+            },
+            "down": {
+                "name": "Abaixo"
+            },
+            "eco": {
+                "name": "Modo eco"
+            },
+            "exit": {
+                "name": "Sa\u00edr"
+            },
+            "fast_forward": {
+                "name": "Avance r\u00e1pido"
+            },
+            "green": {
+                "name": "Verde"
+            },
+            "guide": {
+                "name": "Gu\u00eda"
+            },
+            "hdmi_1": {
+                "name": "HDMI 1"
+            },
+            "hdmi_2": {
+                "name": "HDMI 2"
+            },
+            "hdmi_3": {
+                "name": "HDMI 3"
+            },
+            "hdmi_4": {
+                "name": "HDMI 4"
+            },
+            "home": {
+                "name": "Inicio"
+            },
+            "info": {
+                "name": "Informaci\u00f3n"
+            },
+            "input": {
+                "name": "Entrada"
+            },
+            "jet": {
+                "name": "Modo jet"
+            },
+            "left": {
+                "name": "Esquerda"
+            },
+            "light": {
+                "name": "Activar/desactivar a luz"
+            },
+            "menu": {
+                "name": "Men\u00fa"
+            },
+            "num_0": {
+                "name": "N\u00famero 0"
+            },
+            "num_1": {
+                "name": "N\u00famero 1"
+            },
+            "num_2": {
+                "name": "N\u00famero 2"
+            },
+            "num_3": {
+                "name": "N\u00famero 3"
+            },
+            "num_4": {
+                "name": "N\u00famero 4"
+            },
+            "num_5": {
+                "name": "N\u00famero 5"
+            },
+            "num_6": {
+                "name": "N\u00famero 6"
+            },
+            "num_7": {
+                "name": "N\u00famero 7"
+            },
+            "num_8": {
+                "name": "N\u00famero 8"
+            },
+            "num_9": {
+                "name": "N\u00famero 9"
+            },
+            "ok": {
+                "name": "Correcto"
+            },
+            "open_close": {
+                "name": "Abrir/pechar"
+            },
+            "optical_tv_sound": {
+                "name": "Son \u00f3ptico/TV"
+            },
+            "power": {
+                "name": "Potencia"
+            },
+            "power_off": {
+                "name": "Apagar"
+            },
+            "power_on": {
+                "name": "Acender"
+            },
+            "record": {
+                "name": "Gravar"
+            },
+            "red": {
+                "name": "Vermello"
+            },
+            "repeat": {
+                "name": "Repetir"
+            },
+            "rewind": {
+                "name": "Rebobinar"
+            },
+            "right": {
+                "name": "Dereita"
+            },
+            "sleep": {
+                "name": "Durmir"
+            },
+            "sound_effect": {
+                "name": "Efecto de son"
+            },
+            "speaker_level": {
+                "name": "Nivel dos altofalantes"
+            },
+            "subtitle": {
+                "name": "Subt\u00edtulo"
+            },
+            "swing_v_toggle": {
+                "name": "Activar/desactivar a oscilaci\u00f3n vertical"
+            },
+            "title_popup": {
+                "name": "T\u00edtulo/men\u00fa emerxente"
+            },
+            "up": {
+                "name": "Arriba"
+            },
+            "viraat": {
+                "name": "Modo Viraat"
+            },
+            "wifi": {
+                "name": "Iniciar o emparellamento wifi"
+            },
+            "yellow": {
+                "name": "Amarelo"
+            }
+        },
+        "climate": {
+            "lg_ac": {
+                "state_attributes": {
+                    "fan_mode": {
+                        "state": {
+                            "medium_high": "Medio-alto",
+                            "medium_low": "Media baixa",
+                            "quiet": "Silencioso"
+                        }
+                    },
+                    "swing_horizontal_mode": {
+                        "state": {
+                            "left": "Esquerda",
+                            "left_half": "Metade esquerda",
+                            "middle": "Medio",
+                            "middle_left": "Centro esquerda",
+                            "middle_right": "Centro dereita",
+                            "off": "Desactivado",
+                            "right": "Dereita",
+                            "right_half": "Metade dereita",
+                            "swing": "Oscilaci\u00f3n"
+                        }
+                    },
+                    "swing_mode": {
+                        "state": {
+                            "high": "Alto",
+                            "highest": "O m\u00e1is alto",
+                            "low": "Baixo",
+                            "lowest": "O m\u00e1is baixo",
+                            "middle_high": "Media alta",
+                            "middle_low": "Media baixa",
+                            "off": "Desactivado",
+                            "swing": "Oscilaci\u00f3n"
+                        }
+                    }
+                }
+            }
+        },
+        "event": {
+            "received_command": {
+                "name": "Orde recibida",
+                "state_attributes": {
+                    "event_type": {
+                        "state": {
+                            "aspect": "Aspecto",
+                            "back": "Atr\u00e1s",
+                            "blue": "Azul",
+                            "channel_down": "Canle abaixo",
+                            "channel_up": "Canle arriba",
+                            "down": "Abaixo",
+                            "exit": "Sa\u00edr",
+                            "ez_adjust": "EZ adjust",
+                            "fast_forward": "Avance r\u00e1pido",
+                            "green": "Verde",
+                            "guide": "Gu\u00eda",
+                            "hdmi_1": "HDMI 1",
+                            "hdmi_2": "HDMI 2",
+                            "hdmi_3": "HDMI 3",
+                            "hdmi_4": "HDMI 4",
+                            "home": "Inicio",
+                            "in_start": "In start",
+                            "info": "Informaci\u00f3n",
+                            "input": "Entrada",
+                            "left": "Esquerda",
+                            "list": "Lista",
+                            "menu": "Men\u00fa",
+                            "mute": "Silenciar",
+                            "num_0": "N\u00famero 0",
+                            "num_1": "N\u00famero 1",
+                            "num_2": "N\u00famero 2",
+                            "num_3": "N\u00famero 3",
+                            "num_4": "N\u00famero 4",
+                            "num_5": "N\u00famero 5",
+                            "num_6": "N\u00famero 6",
+                            "num_7": "N\u00famero 7",
+                            "num_8": "N\u00famero 8",
+                            "num_9": "N\u00famero 9",
+                            "ok": "Correcto",
+                            "pause": "Pausa",
+                            "play": "Reproducir",
+                            "power": "Potencia",
+                            "power_off": "Apagar",
+                            "power_on": "Acender",
+                            "red": "Vermello",
+                            "rewind": "Rebobinar",
+                            "right": "Dereita",
+                            "sap": "SAP",
+                            "settings": "Configuraci\u00f3n",
+                            "stop": "Deter",
+                            "subtitle": "Subt\u00edtulo",
+                            "text": "Texto",
+                            "unknown": "Desco\u00f1ecido",
+                            "up": "Arriba",
+                            "volume_down": "Baixar o volume",
+                            "volume_up": "Subir o volume",
+                            "yellow": "Amarelo"
+                        }
+                    }
+                }
+            }
+        },
+        "select": {
+            "energy_limit": {
+                "name": "L\u00edmite de enerx\u00eda",
+                "state": {
+                    "40": "40%",
+                    "60": "60%",
+                    "80": "80%",
+                    "off": "Apagado"
+                }
+            }
+        },
+        "switch": {
+            "auto_clean": {
+                "name": "Limpeza autom\u00e1tica"
+            },
+            "ion_generator": {
+                "name": "Xerador de i\u00f3ns"
+            }
+        }
+    },
+    "selector": {
+        "hvac_modes": {
+            "options": {
+                "cool": "Arrefriar",
+                "dry": "Deshumidificar",
+                "fan_only": "S\u00f3 ventilador",
+                "heat": "Calor"
+            }
+        }
+    }
+}

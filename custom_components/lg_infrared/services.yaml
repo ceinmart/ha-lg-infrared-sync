@@ -1,0 +1,21 @@
+# v1 • 2026-12-29 12:00 -03:00 • Codex (ChatGPT) • ha-lg-infrared-sync • Expose the manual service in Developer Tools.
+sync_state:
+  name: Sincronizar com SmartThinQ
+  description: Consulta um ar SmartThinQ da mesma área e importa seu estado sem transmitir infravermelho.
+  fields:
+    entity_id:
+      name: Ar LG IR
+      required: true
+      selector:
+        entity:
+          filter:
+            - domain: climate
+              integration: lg_infrared
+    source_entity:
+      name: Ar SmartThinQ
+      required: true
+      selector:
+        entity:
+          filter:
+            - domain: climate
+              integration: smartthinq_sensors
