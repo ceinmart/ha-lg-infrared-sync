@@ -1,4 +1,4 @@
-# v1 • 2026-12-29 12:00 -03:00 • Codex (ChatGPT) • ha-lg-infrared-sync • Register a single-appliance import action.
+# v2 • 2026-12-29 13:15 -03:00 • Original: 2026-12-29 12:00 -03:00 • Codex (ChatGPT) • ha-lg-infrared-sync • Register a single-appliance import action.
 import probatio
 
 from homeassistant.components.lg_infrared import (
@@ -27,6 +27,7 @@ async def async_setup(hass, config):
             {
                 probatio.Required("entity_id"): cv.entity_ids,
                 probatio.Required("source_entity"): cv.entity_id,
+                probatio.Optional("official_entity"): cv.entity_id,
             }
         ),
         supports_response=SupportsResponse.OPTIONAL,

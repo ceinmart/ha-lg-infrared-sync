@@ -1,18 +1,19 @@
 <!--
-Versão: v1
+Versão: v2
+Alterado em: 2026-12-29 13:15 -03:00
 Criado em: 2026-12-29 12:05 -03:00
 Criado por: Codex (ChatGPT)
 Projeto / pasta: ha-lg-infrared-sync
 Finalidade: Instalação, limites e validação da sincronização manual.
 -->
 
-# LG Infrared + SmartThinQ Sync 0.1.0
+# LG Infrared + SmartThinQ Sync 0.2.0
 
 Importa o estado de um ar-condicionado SmartThinQ para a entidade de climatização LG Infrared do Home Assistant. A ação consulta a SmartThinQ sob demanda e atualiza a memória local do LG IR sem chamar o emissor. O estado IR continua presumido. Uma leitura da nuvem não confirma a execução de comandos físicos.
 
 **Compatibilidade testada em isolamento:** Home Assistant Core 2026.12.2, contrato de estado da SmartThinQ 0.43.0 e Celsius. A integração personalizada usa o mesmo domínio da nativa e delega ao Core os fluxos de configuração, os acessórios e os emissores. Depende de APIs internas. Verifique os testes e a compatibilidade a cada atualização.
 
-[Versão 0.1.0](https://github.com/ceinmart/ha-lg-infrared-sync/releases/tag/v0.1.0) · [Histórico](CHANGELOG.md) · [Versões](https://github.com/ceinmart/ha-lg-infrared-sync/releases) · [Testes](tests/test_sync.py)
+[Versão 0.2.0](https://github.com/ceinmart/ha-lg-infrared-sync/releases/tag/v0.2.0) · [Histórico](CHANGELOG.md) · [Versões](https://github.com/ceinmart/ha-lg-infrared-sync/releases) · [Testes](tests/test_sync.py)
 
 ## Instalação e reversão
 
@@ -29,6 +30,10 @@ data:
 ```
 
 Para reverter, remova apenas o pacote personalizado pelo Marketplace, mantenha as entradas LG Infrared e reinicie. Verifique os IDs e a disponibilidade dos aparelhos. A implementação nativa pode arredondar a temperatura na restauração.
+
+## Alternativa LG oficial
+
+Após falha, o usuário pode confirmar a inclusão de `official_entity: climate.exemplo_oficial` junto com o par original. Esse parâmetro seleciona os dados locais da LG oficial sem consulta externa. A fonte precisa pertencer à mesma área ou estar sem área. Neste último caso, confira explicitamente o vínculo do aparelho. A leitura pode estar desatualizada. O retorno informa `official`, a hora de importação e `source_reported`. Oscilação ligada vira swing. Oscilação desligada não indica uma posição específica e mantém o campo IR anterior sem confirmação.
 
 ## Contrato da ação
 

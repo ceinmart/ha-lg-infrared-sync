@@ -1,4 +1,4 @@
-# v1 • 2026-12-29 12:00 -03:00 • Codex (ChatGPT) • ha-lg-infrared-sync • Offline tests against Home Assistant Core.
+# v2 • 2026-12-29 13:15 -03:00 • Original: 2026-12-29 12:00 -03:00 • Codex (ChatGPT) • ha-lg-infrared-sync • Offline tests against Home Assistant Core.
 import unittest
 from types import SimpleNamespace as NS
 from unittest.mock import AsyncMock, Mock, patch
@@ -277,6 +277,40 @@ class TestImport(unittest.IsolatedAsyncioTestCase):
                 return_value=NS(permissions=NS(check_entity=lambda k, _: k == IR))
             )
         )
+        with self.assertRaises(ServiceValidationError):
+            await self.action(self.call)
+        self.source.async_update_ha_state.assert_not_called()
+        self.emitter.assert_not_called()
+
+    async def test_official_is_local_and_partial(self):
+        from homeassistant.core import State
+
+        official = "climate.test_official"
+        self.rows[official] = NS(
+            platform="lg_thinq",
+            domain="climate",
+            area_id=None,
+            device_id=None,
+            disabled_by=None,
+            entity_id=official,
+        )
+        self.source.async_update_ha_state = AsyncMock()
+        self.snapshot = State(
+            official,
+            "cool",
+            {
+                "swing_mode": "on",
+                "swing_horizontal_mode": "off",
+                "fan_mode": "mid_high",
+            },
+        )
+        self.call.data["official_entity"] = official
+        result = await self.action(self.call)
+        self.assertTrue(result["official"])
+        self.assertEqual(self.ir.swing_mode, "swing")
+        self.assertEqual(self.ir.fan_mode, "medium_high")
+        self.assertEqual(result["preserved"], ["temperature", "swing_horizontal_mode"])
+        self.rows[official].area_id = "other"
         with self.assertRaises(ServiceValidationError):
             await self.action(self.call)
         self.source.async_update_ha_state.assert_not_called()

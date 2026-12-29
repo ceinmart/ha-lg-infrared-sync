@@ -1,4 +1,4 @@
-# v1 • 2026-12-29 12:00 -03:00 • Codex (ChatGPT) • ha-lg-infrared-sync • Manual SmartThinQ read, validation and state import.
+# v2 • 2026-12-29 13:15 -03:00 • Original: 2026-12-29 12:00 -03:00 • Codex (ChatGPT) • ha-lg-infrared-sync • Manual SmartThinQ read, validation and state import.
 import asyncio
 from math import isfinite
 
@@ -109,17 +109,70 @@ def validate_pair(hass, target_id, source_id):
     )
 
 
+def import_official(hass, target_id, target, official_id):
+    """Read the explicitly selected local HA state. No refresh or IR action."""
+    registry = er.async_get(hass)
+    row = registry.async_get(official_id)
+    require(
+        row
+        and row.domain == "climate"
+        and row.platform == "lg_thinq"
+        and not row.disabled_by,
+        "Fonte oficial inválida.",
+    )
+
+    def area(item):
+        dev = dr.async_get(hass).async_get(item.device_id) if item.device_id else None
+        return item.area_id or (dev and dev.area_id)
+
+    room = area(row)
+    require(
+        not room or room == area(registry.async_get(target_id)),
+        "A fonte oficial está em outra área.",
+    )
+    state = hass.states.get(official_id)
+    fields = normalize(state, target)
+    for key in ("swing_mode", "swing_horizontal_mode"):
+        if state.attributes.get(key) == "on":
+            fields[key] = "swing"
+        elif state.attributes.get(key) == "off":
+            # A stopped vane may be at any fixed position.
+            fields.pop(key, None)
+    info = {
+        "source": official_id,
+        "timestamp": dt.utcnow().isoformat(),
+        "source_reported": state.last_reported.isoformat(),
+        "official": True,
+        "imported": fields,
+        "preserved": [
+            key
+            for key in (
+                "hvac_mode",
+                "temperature",
+                "fan_mode",
+                "swing_mode",
+                "swing_horizontal_mode",
+            )
+            if key not in fields
+        ],
+    }
+    target.apply_import(fields, info)
+    return info
+
+
 async def sync_state(hass, call):
     targets = call.data["entity_id"]
     require(len(targets) == 1, "Selecione apenas um ar LG IR.")
     target_id, source_id = targets[0], call.data["source_entity"]
+    official = call.data.get("official_entity")
     if uid := call.context.user_id:
         user = await hass.auth.async_get_user(uid)
         require(
             user
             and all(
                 user.permissions.check_entity(k, POLICY_CONTROL)
-                for k in (source_id, target_id)
+                for k in (source_id, target_id, official)
+                if k
             ),
             "Sem acesso aos dois aparelhos.",
         )
@@ -130,12 +183,14 @@ async def sync_state(hass, call):
     require(
         isinstance(target, SyncMixin) and target.available, "Emissor IR indisponível."
     )
+    require(not target._sync_pending and not target._sending, "Aparelho ocupado.")
+    if official:
+        return import_official(hass, target_id, target, official)
     require(
         source and source.available and hasattr(source, "coordinator"),
         "SmartThinQ indisponível.",
     )
     require(not getattr(source, "_use_h_mode", False), "Eixo de oscilação ambíguo.")
-    require(not target._sync_pending and not target._sending, "Aparelho ocupado.")
     target._sync_pending = True
     try:
         revision = target._revision
